@@ -542,11 +542,20 @@ textarea {
     padding-block: 54px;
   }
   .ls-header-inner {
-    height: 62px;
+    height: 60px;
+    gap: 8px;
+  }
+  .ls-header-actions {
+    gap: 5px;
+  }
+  .ls-icon-btn {
+    min-width: 34px;
+    height: 34px;
+    padding-inline: 7px;
   }
   .ls-brand-wordmark-main {
-    font-size: 21px;
-    letter-spacing: 0.16em;
+    font-size: 19px;
+    letter-spacing: 0.13em;
   }
   .ls-brand-wordmark-sub {
     display: none;

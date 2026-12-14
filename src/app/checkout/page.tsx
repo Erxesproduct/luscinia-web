@@ -12,6 +12,15 @@ import { QPayPanel } from "@/components/QPayPanel";
 import { EBarimtSelector } from "@/components/EBarimtSelector";
 import type { EBarimtRecipientType, OrderEBarimtInfo, OrderQPayInfo, PaymentMethodKey } from "@/lib/types";
 
+function generateOrderRef(): string {
+  const bytes = new Uint32Array(1);
+  if (typeof window !== "undefined" && window.crypto?.getRandomValues) {
+    window.crypto.getRandomValues(bytes);
+    return `LS-${100000 + (bytes[0] % 900000)}`;
+  }
+  return `LS-${String(Date.now()).slice(-6)}`;
+}
+
 export default function CheckoutPage() {
   const router = useRouter();
   const { cart, cartSubtotal, placeOrder } = useStore();
@@ -80,7 +89,7 @@ export default function CheckoutPage() {
     setSubmitting(true);
 
     try {
-      const tempRef = `LS-${Math.floor(100000 + Math.random() * 900000)}`;
+      const tempRef = generateOrderRef();
       let qpayInfo: OrderQPayInfo | undefined;
 
       if (paymentMethod === "qpay") {
