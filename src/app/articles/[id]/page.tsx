@@ -5,7 +5,7 @@ import { ArrowLeft, ExternalLink } from "lucide-react";
 import { getArticleById, getArticles } from "@/lib/catalog";
 
 export function generateStaticParams() {
-  return getArticles().map((a) => ({ id: String(a.id) }));
+  return getArticles(true).map((a) => ({ id: String(a.id) }));
 }
 
 export default async function ArticleDetailPage({

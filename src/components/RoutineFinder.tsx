@@ -14,6 +14,18 @@ const ROUTINES: Array<{
   note: string;
 }> = [
   {
+    slug: "traditional-shaving",
+    title: "Уламжлалт сахал хусалт",
+    subtitle: "Proraso хөөс, тос, хэрэгсэл",
+    note: "Италийн сонгодог барбер уламжлалаар арьсыг зөөлрүүлж, тухтай хусах арчилгаа.",
+  },
+  {
+    slug: "beard-care",
+    title: "Сахал арчилгаа",
+    subtitle: "Proraso шампунь, бальзам, тос",
+    note: "Сахлыг цэвэрлэх, зөөлрүүлэх, хэлбэр барих өдөр тутмын цогц шийдлүүд.",
+  },
+  {
     slug: "daily-oral",
     title: "Өдөр тутмын амны хөндийн арчилгаа",
     subtitle: "Marvis шүдний оо ба сойз",
@@ -26,18 +38,6 @@ const ROUTINES: Array<{
     note: "Урт хугацаанд сэргэг мэдрэмж төрүүлэх гаа болон анхилуун ургамлын цуглуулга.",
   },
   {
-    slug: "traditional-shaving",
-    title: "Уламжлалт сахал хусалт",
-    subtitle: "Proraso хөөс, тос, хэрэгсэл",
-    note: "Италийн сонгодог барбер уламжлалаар арьсыг зөөлрүүлж, тухтай хусах арчилгаа.",
-  },
-  {
-    slug: "beard-care",
-    title: "Сахал арчилгаа",
-    subtitle: "Proraso шампунь, бальзам, багц",
-    note: "Сахлыг цэвэрлэх, зөөлрүүлэх, хэлбэр барих өдөр тутмын цогц шийдлүүд.",
-  },
-  {
     slug: "hair-styling",
     title: "Үс засалт",
     subtitle: "Tenax шампунь, помад, гел",
@@ -46,39 +46,48 @@ const ROUTINES: Array<{
   {
     slug: "gift-selection",
     title: "Бэлгийн сонголт",
-    subtitle: "Valobra саван & Proraso багц",
+    subtitle: "Valobra, Proraso & Marvis багц",
     note: "Италийн тансаг савлагаатай, утга учиртай бэлгийн цуглуулгууд.",
   },
 ];
 
-export function RoutineFinder() {
-  const [activeRoutine, setActiveRoutine] = useState<RoutineSlug>("daily-oral");
+interface RoutineFinderProps {
+  excludeIds?: number[];
+}
+
+export function RoutineFinder({ excludeIds = [] }: RoutineFinderProps) {
+  const [activeRoutine, setActiveRoutine] = useState<RoutineSlug>("traditional-shaving");
 
   const activeMeta = ROUTINES.find((r) => r.slug === activeRoutine) || ROUTINES[0];
-  const products = useMemo(() => getProductsByRoutine(activeRoutine).slice(0, 4), [activeRoutine]);
+  const products = useMemo(() => {
+    const excluded = new Set(excludeIds);
+    const all = getProductsByRoutine(activeRoutine);
+    const preferred = all.filter((p) => !excluded.has(p.id));
+    return (preferred.length >= 3 ? preferred : all).slice(0, 3);
+  }, [activeRoutine, excludeIds]);
 
   return (
     <section className="ls-section" style={{ background: "var(--ivory-soft)", borderTop: "1px solid var(--border-warm)" }}>
       <div className="ls-container">
-        <div style={{ maxWidth: 640, marginBottom: 30 }}>
+        <div style={{ maxWidth: 660, marginBottom: 30 }}>
           <div className="ls-eyebrow" style={{ color: "var(--burgundy)", display: "inline-flex", alignItems: "center", gap: 6 }}>
             <Sparkles size={13} />
             <span>GROOMING ROUTINE FINDER</span>
           </div>
-          <h2 className="ls-display" style={{ fontSize: "clamp(34px, 4.2vw, 52px)", margin: "10px 0 10px", fontWeight: 500 }}>
-            Өөрийн арчилгааны хэв маягийг сонгоно уу
+          <h2 className="ls-display" style={{ fontSize: "clamp(34px, 4.2vw, 50px)", margin: "10px 0 10px", fontWeight: 500 }}>
+            Өөрийн арчилгааны дадлыг бүрдүүлээрэй
           </h2>
           <p style={{ fontSize: 15, color: "var(--ink-muted)", margin: 0 }}>
-            Таны өдөр тутмын хэрэгцээнд нийцэх одоогоор бэлэн байгаа бүтээгдэхүүнүүдийг шууд санал болгоё.
+            Өдөр тутмын хэрэгцээгээ сонгоод одоогоор бэлэн байгаа Итали бүтээгдэхүүнүүдийг шууд хараарай.
           </p>
         </div>
 
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))",
-            gap: 12,
-            marginBottom: 30,
+            gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+            gap: 11,
+            marginBottom: 28,
           }}
         >
           {ROUTINES.map((r) => {
@@ -90,7 +99,7 @@ export function RoutineFinder() {
                 onClick={() => setActiveRoutine(r.slug)}
                 style={{
                   textAlign: "left",
-                  padding: "16px 18px",
+                  padding: "15px 17px",
                   borderRadius: 12,
                   border: active ? "1.5px solid var(--burgundy)" : "1px solid var(--border-warm)",
                   background: active ? "var(--burgundy)" : "#ffffff",
@@ -99,8 +108,8 @@ export function RoutineFinder() {
                   transition: "all 0.2s ease",
                 }}
               >
-                <div style={{ fontSize: 14.5, fontWeight: 700, marginBottom: 4 }}>{r.title}</div>
-                <div style={{ fontSize: 12.5, opacity: active ? 0.85 : 0.65 }}>{r.subtitle}</div>
+                <div style={{ fontSize: 14, fontWeight: 700, marginBottom: 4 }}>{r.title}</div>
+                <div style={{ fontSize: 12.5, opacity: active ? 0.86 : 0.65 }}>{r.subtitle}</div>
               </button>
             );
           })}
@@ -122,20 +131,11 @@ export function RoutineFinder() {
           </Link>
         </div>
 
-        {products.length > 0 ? (
-          <div className="ls-grid-4">
-            {products.map((p) => (
-              <ProductCard key={p.id} product={p} />
-            ))}
-          </div>
-        ) : (
-          <div className="ls-card" style={{ padding: 32, textAlign: "center", color: "var(--ink-muted)" }}>
-            Энэ ангилалд одоогоор бэлэн бүтээгдэхүүн шинэчлэгдэж байна.{" "}
-            <Link href="/products" style={{ color: "var(--burgundy)", fontWeight: 700 }}>
-              Бүх бүтээгдэхүүн үзэх
-            </Link>
-          </div>
-        )}
+        <div className="ls-grid-3">
+          {products.map((p) => (
+            <ProductCard key={p.id} product={p} />
+          ))}
+        </div>
       </div>
     </section>
   );

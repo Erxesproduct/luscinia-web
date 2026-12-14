@@ -52,7 +52,8 @@ function assertImagesAreWebp() {
     throw new Error(`Found non-WebP files: ${nonWebp.slice(0, 5).join(", ")}`);
   }
   for (const sc of [
-    "hero-luscinia.webp",
+    "hero-gentleman-desktop.webp",
+    "hero-gentleman-mobile.webp",
     "marvis-garden.webp",
     "proraso-barber.webp",
     "valobra-giftbox.webp",
@@ -204,7 +205,8 @@ async function main() {
     await cdp.send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
     await cdp.navigate(`${BASE_URL}/`);
     const homeCheck = await cdp.evalJs(`({
-      hasHero: document.body.innerText.includes("THE ART OF EVERYDAY RITUAL."),
+      hasHero: document.body.innerText.includes("THE GENTLEMAN'S DAILY RITUAL."),
+      hasFourNeeds: document.body.innerText.includes("ORAL CARE") && document.body.innerText.includes("SHAVING & BEARD") && document.body.innerText.includes("HAIR STYLING") && document.body.innerText.includes("SOAP & GIFTING"),
       hasMarvis: document.body.innerText.includes("MARVIS"),
       hasProraso: document.body.innerText.includes("PRORASO"),
       hasTenax: document.body.innerText.includes("TENAX"),
@@ -212,7 +214,7 @@ async function main() {
       hasJournal: document.body.innerText.includes("THE ART OF GROOMING."),
       overflow: document.documentElement.scrollWidth - window.innerWidth
     })`);
-    if (!homeCheck.hasHero || !homeCheck.hasMarvis || !homeCheck.hasProraso || !homeCheck.hasTenax || !homeCheck.hasValobra || !homeCheck.hasJournal) {
+    if (!homeCheck.hasHero || !homeCheck.hasFourNeeds || !homeCheck.hasMarvis || !homeCheck.hasProraso || !homeCheck.hasTenax || !homeCheck.hasValobra || !homeCheck.hasJournal) {
       throw new Error(`Homepage missing key brand sections: ${JSON.stringify(homeCheck)}`);
     }
     if (homeCheck.overflow > 1) throw new Error(`Desktop 1440px overflow: ${homeCheck.overflow}px`);

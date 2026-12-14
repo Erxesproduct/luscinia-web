@@ -131,7 +131,7 @@ export function Footer() {
           }}
         >
           <span>© {new Date().getFullYear()} Luscinia LLC · Италийн арчилгааны албан ёсны дистрибьютер</span>
-          <span>Улаанбаатар хот · QPay & eBarimt дэмжинэ</span>
+          <span>Улаанбаатар хот · Албан ёсны баталгаатай худалдаа</span>
         </div>
       </div>
     </footer>

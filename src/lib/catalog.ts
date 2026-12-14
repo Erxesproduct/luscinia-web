@@ -27,16 +27,39 @@ export function getAvailableMarvisFlavors(): MarvisFlavorInfo[] {
   return CATALOG.availableFlavors;
 }
 
-export function getProductsByFlavor(flavorKey: string): Product[] {
-  return CATALOG.products.filter((p) => p.brandSlug === "marvis" && p.flavorKey === flavorKey && p.inStock);
+export function getAllMarvisFlavors(): MarvisFlavorInfo[] {
+  return CATALOG.collectionFlavors && CATALOG.collectionFlavors.length > 0
+    ? CATALOG.collectionFlavors
+    : CATALOG.availableFlavors.map((f) => ({ ...f, totalCount: f.count, isAvailable: true }));
+}
+
+export function getProductsByFlavor(flavorKey: string, includeSoldOut = false): Product[] {
+  return CATALOG.products.filter(
+    (p) => p.brandSlug === "marvis" && p.flavorKey === flavorKey && (includeSoldOut || p.inStock)
+  );
+}
+
+export function extractProductSize(name: string): string {
+  const m = name.match(/(\d+\s*(?:x\s*\d+\s*)?(?:ml|g|гр|мл|pcs|ш))/i);
+  const fluorideFree = /фторгүй/i.test(name);
+  const base = m ? m[1].replace(/\s+/g, "").toLowerCase() : "";
+  if (base && fluorideFree) return `${base} · Фторгүй`;
+  if (base) return base;
+  if (fluorideFree) return "Фторгүй";
+  return "";
 }
 
 export function getProductsByRoutine(routine: RoutineSlug): Product[] {
   return CATALOG.products.filter((p) => p.inStock && p.routines.includes(routine));
 }
 
-export function getArticles(): ArticleItem[] {
-  return CATALOG.articles;
+export function getArticles(includeArchived = false): ArticleItem[] {
+  if (includeArchived) return CATALOG.articles;
+  return CATALOG.articles.filter((a) => !a.isArchivedPromo);
+}
+
+export function getArchivedArticles(): ArticleItem[] {
+  return CATALOG.articles.filter((a) => Boolean(a.isArchivedPromo));
 }
 
 export function getArticleById(id: number): ArticleItem | undefined {

@@ -73,6 +73,8 @@ export interface MarvisFlavorInfo {
   mnNote: string;
   color: string;
   count: number;
+  totalCount?: number;
+  isAvailable?: boolean;
   primaryProductId: number;
   thumbnail: string;
   minPrice: number;
@@ -87,6 +89,8 @@ export interface ArticleItem {
   publishedAt: string;
   sourceUrl: string;
   socialUrl: string;
+  isArchivedPromo?: boolean;
+  categoryLabel?: string;
 }
 
 export interface BannerItem {
@@ -129,6 +133,7 @@ export interface CatalogData {
   };
   brands: BrandInfo[];
   availableFlavors: MarvisFlavorInfo[];
+  collectionFlavors?: MarvisFlavorInfo[];
   articles: ArticleItem[];
   banners: BannerItem[];
   products: Product[];
