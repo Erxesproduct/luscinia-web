@@ -1,0 +1,3822 @@
+{
+  "generatedAt": "2026-12-14T01:01:52.815Z",
+  "source": "https://luscinia.mn",
+  "shop": {
+    "id": 16964,
+    "name": "Luscinia",
+    "phone": "89003184",
+    "email": "bulbul@luscinia.mn",
+    "address": "СБД 1-р хороо The One Residence хотхон 26Д байр - 1 тоот",
+    "facebook": "https://www.facebook.com/Marvis.Mongolia",
+    "instagram": "https://www.instagram.com/marvis_mongolia/",
+    "logo": "/images/brands/luscinia-logo.webp",
+    "about": "MARVIS, PRORASO, TENAX, VALOBRA зэрэг Итали улсын тансаг зэрэглэлийн брэндүүдийг Монголд албан ёсны эрхтэйгээр худалдаалж байна.",
+    "hasQpay": true,
+    "rawDeliveryOptions": [
+      {
+        "id": 3181,
+        "delivery_is_countryside": false,
+        "delivery_price_limit": "200000.00",
+        "delivery_price": "15000.00",
+        "delivery_title": "Сонгинохайрхан дүүрэг",
+        "delivery_description": ""
+      },
+      {
+        "id": 2927,
+        "delivery_is_countryside": false,
+        "delivery_price_limit": "150000.00",
+        "delivery_price": "9000.00",
+        "delivery_title": "Ulaanbaatar",
+        "delivery_description": ""
+      },
+      {
+        "id": 288,
+        "delivery_is_countryside": false,
+        "delivery_price_limit": "150000.00",
+        "delivery_price": "9000.00",
+        "delivery_title": "Улаанбаатар",
+        "delivery_description": "Үндсэн хүргэлт"
+      }
+    ]
+  },
+  "stats": {
+    "totalProducts": 118,
+    "inStockProducts": 88,
+    "soldOutProducts": 30,
+    "onSaleProducts": 40,
+    "availableFlavorCount": 14,
+    "articleCount": 9
+  },
+  "brands": [
+    {
+      "slug": "marvis",
+      "name": "MARVIS",
+      "tagline": "THE ART OF THE SMILE",
+      "mnTagline": "Өнгөлөг, тансаг Итали амны хөндийн арчилгаа",
+      "origin": "Флоренц, Итали · 1958 оноос",
+      "palette": {
+        "bg": "#571C2A",
+        "accent": "#E8D5CF",
+        "ink": "#F4EFE7"
+      },
+      "heroImage": "/images/scenes/marvis-garden.webp",
+      "subCategories": [
+        {
+          "slug": "toothpaste",
+          "label": "Шүдний оо"
+        },
+        {
+          "slug": "mouthwash",
+          "label": "Ам зайлагч"
+        },
+        {
+          "slug": "toothbrushes",
+          "label": "Шүдний сойз"
+        },
+        {
+          "slug": "gift-sets",
+          "label": "Бэлгийн багц"
+        }
+      ],
+      "totalCount": 42,
+      "inStockCount": 29
+    },
+    {
+      "slug": "proraso",
+      "name": "PRORASO",
+      "tagline": "THE BARBER TRADITION",
+      "mnTagline": "Италийн уламжлалт барбер сахлын урлаг",
+      "origin": "Флоренц, Итали · 1948 оноос",
+      "palette": {
+        "bg": "#243B32",
+        "accent": "#C7A878",
+        "ink": "#F4EFE7"
+      },
+      "heroImage": "/images/scenes/proraso-barber.webp",
+      "subCategories": [
+        {
+          "slug": "shaving",
+          "label": "Сахал хусалт"
+        },
+        {
+          "slug": "beard-care",
+          "label": "Сахал арчилгаа"
+        },
+        {
+          "slug": "aftershave",
+          "label": "Сахлын дараах арчилгаа"
+        },
+        {
+          "slug": "accessories",
+          "label": "Мэргэжлийн хэрэгсэл"
+        },
+        {
+          "slug": "gift-kits",
+          "label": "Бэлгийн багц"
+        }
+      ],
+      "totalCount": 62,
+      "inStockCount": 46
+    },
+    {
+      "slug": "tenax",
+      "name": "TENAX",
+      "tagline": "THE MODERN GENTLEMAN",
+      "mnTagline": "Орчин үеийн эрчүүдийн үс засалтын брэнд",
+      "origin": "Флоренц, Итали",
+      "palette": {
+        "bg": "#242424",
+        "accent": "#C7A878",
+        "ink": "#F4EFE7"
+      },
+      "heroImage": "/images/scenes/atelier-flatlay.webp",
+      "subCategories": [
+        {
+          "slug": "pomade",
+          "label": "Үсний помад"
+        },
+        {
+          "slug": "hair-gel",
+          "label": "Үсний гел"
+        },
+        {
+          "slug": "styling",
+          "label": "Үс арчилгаа & засалт"
+        }
+      ],
+      "totalCount": 6,
+      "inStockCount": 5
+    },
+    {
+      "slug": "valobra",
+      "name": "VALOBRA",
+      "tagline": "THE ART OF SOAP",
+      "mnTagline": "Гар аргаар бүтээсэн Италийн уламжлалт саван ба бэлгийн цуглуулга",
+      "origin": "Генуя, Итали · 1903 оноос",
+      "palette": {
+        "bg": "#F4EFE7",
+        "accent": "#243B32",
+        "ink": "#211A17"
+      },
+      "heroImage": "/images/scenes/valobra-giftbox.webp",
+      "subCategories": [
+        {
+          "slug": "soap",
+          "label": "Гар хийцийн саван"
+        },
+        {
+          "slug": "gift-boxes",
+          "label": "Бэлгийн хайрцаг"
+        },
+        {
+          "slug": "collections",
+          "label": "Цуглуулга"
+        }
+      ],
+      "totalCount": 8,
+      "inStockCount": 8
+    }
+  ],
+  "availableFlavors": [
+    {
+      "key": "classic-strong-mint",
+      "name": "Classic Strong Mint",
+      "mnNote": "Сонгодог хүчтэй гаа",
+      "color": "#1E5631",
+      "count": 3,
+      "primaryProductId": 433330,
+      "thumbnail": "/images/products/a7450c3304e9de.webp",
+      "minPrice": 18000
+    },
+    {
+      "key": "jasmin-mint",
+      "name": "Jasmin Mint",
+      "mnNote": "Мэлрэг цэцэг ба гаа",
+      "color": "#6E5A8A",
+      "count": 3,
+      "primaryProductId": 433313,
+      "thumbnail": "/images/products/1e4602cf673eba.webp",
+      "minPrice": 37500
+    },
+    {
+      "key": "cinnamon-mint",
+      "name": "Cinnamon Mint",
+      "mnNote": "Шанцай ба сэргэг гаа",
+      "color": "#9E2A2B",
+      "count": 2,
+      "primaryProductId": 433339,
+      "thumbnail": "/images/products/0b56f39c662818.webp",
+      "minPrice": 40700
+    },
+    {
+      "key": "ginger-mint",
+      "name": "Ginger Mint",
+      "mnNote": "Цагаан гааны дулаан амт",
+      "color": "#C87D28",
+      "count": 1,
+      "primaryProductId": 433319,
+      "thumbnail": "/images/products/e1fe0ad278fd55.webp",
+      "minPrice": 40700
+    },
+    {
+      "key": "anise-mint",
+      "name": "Anise Mint",
+      "mnNote": "Од гоньд ба сэргэг гаа",
+      "color": "#1E6F78",
+      "count": 2,
+      "primaryProductId": 433311,
+      "thumbnail": "/images/products/b837625ea1f176.webp",
+      "minPrice": 40700
+    },
+    {
+      "key": "whitening-mint",
+      "name": "Whitening Mint",
+      "mnNote": "Цайруулах мөсөн гаа",
+      "color": "#8B95A1",
+      "count": 4,
+      "primaryProductId": 710089,
+      "thumbnail": "/images/products/636c5f24cb770c.webp",
+      "minPrice": 25000
+    },
+    {
+      "key": "smokers-whitening",
+      "name": "Smokers Whitening Mint",
+      "mnNote": "Толбо арилгах хүчтэй цайруулагч",
+      "color": "#6D7682",
+      "count": 1,
+      "primaryProductId": 330290,
+      "thumbnail": "/images/products/6764e4444bdeb2.webp",
+      "minPrice": 49500
+    },
+    {
+      "key": "black-forest",
+      "name": "Black Forest",
+      "mnNote": "Хар интоор ба шоколадтай гаа",
+      "color": "#4A1C2A",
+      "count": 1,
+      "primaryProductId": 433340,
+      "thumbnail": "/images/products/fb9dff68efe1f8.webp",
+      "minPrice": 40700
+    },
+    {
+      "key": "orange-blossom",
+      "name": "Orange Blossom",
+      "mnNote": "Жүржийн цэцгийн зөөлөн амт",
+      "color": "#D46A34",
+      "count": 1,
+      "primaryProductId": 433332,
+      "thumbnail": "/images/products/529b98c24df35a.webp",
+      "minPrice": 40700
+    },
+    {
+      "key": "dreamy-osmanthus",
+      "name": "Dreamy Osmanthus",
+      "mnNote": "Османтус цэцэг ба жимсний нот",
+      "color": "#D18D2F",
+      "count": 1,
+      "primaryProductId": 459009,
+      "thumbnail": "/images/products/06678aa99ded21.webp",
+      "minPrice": 42000
+    },
+    {
+      "key": "aquatic-mint",
+      "name": "Aquatic Mint",
+      "mnNote": "Далайн сэргэг амт",
+      "color": "#226597",
+      "count": 2,
+      "primaryProductId": 710090,
+      "thumbnail": "/images/products/57015841a504cd.webp",
+      "minPrice": 18000
+    },
+    {
+      "key": "amarelli-licorice",
+      "name": "Amarelli Licorice",
+      "mnNote": "Чихэр өвс ба сонгодог гаа",
+      "color": "#2B2B2B",
+      "count": 1,
+      "primaryProductId": 433314,
+      "thumbnail": "/images/products/adca6057aaa506.webp",
+      "minPrice": 42000
+    },
+    {
+      "key": "sensitive-gums",
+      "name": "Sensitive Gums",
+      "mnNote": "Эмзэг буйланд зориулсан зөөлөн гаа",
+      "color": "#B57B84",
+      "count": 2,
+      "primaryProductId": 330288,
+      "thumbnail": "/images/products/2954a3777c337b.webp",
+      "minPrice": 47500
+    },
+    {
+      "key": "spearmint",
+      "name": "Spearmint",
+      "mnNote": "Цэвэр ногоон гаа",
+      "color": "#2A7B56",
+      "count": 1,
+      "primaryProductId": 433331,
+      "thumbnail": "/images/products/3f98332232ceb9.webp",
+      "minPrice": 48000
+    }
+  ],
+  "articles": [
+    {
+      "id": 64893,
+      "title": "Emart Уран ган салбарт MARVIS худалдаалагдаж эхэллээ!!",
+      "summary": "🇮🇹 #MARVIS | #Emart Уран ган ✨\n\n 🦷 Өвөрмөц амт, тансаг мэдрэмж\n ✨ Өдөр тутмын амны хөндийн арчилгаа\n 🇮🇹 Италид үйлдвэрлэв.\n\n Өдөр бүрийн арчилгаандаа Италийн хэв маяг, чанар, онцгой мэд...",
+      "body": "🇮🇹 #MARVIS | #Emart Уран ган ✨\n\n 🦷 Өвөрмөц амт, тансаг мэдрэмж\n ✨ Өдөр тутмын амны хөндийн арчилгаа\n 🇮🇹 Италид үйлдвэрлэв.\n\n Өдөр бүрийн арчилгаандаа Италийн хэв маяг, чанар, онцгой мэдрэмжийг нэмээрэй.\n\n 📍 emart – Уран Ган салбар\n\n #MARVIS #ItalianStyle #OralCare #MadeInItaly #emartMongolia",
+      "image": "/images/articles/c2e97969e4af0f.webp",
+      "publishedAt": "2026-11-12T03:38:18.121Z",
+      "sourceUrl": "https://luscinia.mn/posts/64893",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 47662,
+      "title": "Хуурамч Marvis хямдхан байж магадгүй. Гэхдээ жинхэнэ чанарыг хэн ч хуулж чаддаггүй.",
+      "summary": "Marvis — Итали чанар, итгэлцлийн баталгаа\n Эрхэм хэрэглэгч та бүхэн албан ёсны эрхтэй, баталгаатай борлуулагчаас худалдан авалт хийгээрэй.\n Италийн Marvis брэндийн Монгол дахь цорын ганц алб...",
+      "body": "Marvis — Итали чанар, итгэлцлийн баталгаа\n Эрхэм хэрэглэгч та бүхэн албан ёсны эрхтэй, баталгаатай борлуулагчаас худалдан авалт хийгээрэй.\n Италийн Marvis брэндийн Монгол дахь цорын ганц албан ёсны дистрибьютер — “Лүсиниа” ХХК.",
+      "image": "/images/articles/f9cfbf83377d5c.webp",
+      "publishedAt": "2025-11-17T03:54:38.946Z",
+      "sourceUrl": "https://luscinia.mn/posts/47662",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 39794,
+      "title": "МОНГОЛ ЦЭРГИЙН ӨДӨР",
+      "summary": "Эр цэргийн баярыг тохиолдуулан Итали улсын тансаг зэрэглэлийн #PRORASO болон #TENEX брэнд сахал, үс арчилгааны бэлгийн багц дээрээ 20% хямдрал зарлаж байна.\n Халамжит хань, дурлалт залуу, ха...",
+      "body": "Эр цэргийн баярыг тохиолдуулан Итали улсын тансаг зэрэглэлийн #PRORASO болон #TENEX брэнд сахал, үс арчилгааны бэлгийн багц дээрээ 20% хямдрал зарлаж байна.\n Халамжит хань, дурлалт залуу, хайртай аав, ах, дүүдээ цэргийн баяраар бэлэг болгон өгөөрэй.\n \"Таны өдөр тутмын сахлын хамтрагч\" #proraso\n ﻿ Холбоо барих: 89003184, 89003176",
+      "image": "/images/articles/79a4b7e5ce8925.webp",
+      "publishedAt": "2025-03-12T10:16:29.156Z",
+      "sourceUrl": "https://luscinia.mn/posts/39794",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 39125,
+      "title": "Шар шинийн баярт зориулсан бэлэгтэй худалдаа",
+      "summary": "Marvis Sensetive gum төрлөөс худалдан авалт бүрд доорх 2 бэлгээс сонголтоор бэлгэд аваарай.\n 25мл аяллын оо-с 1ш эсвэл\n Marvis шүдний сойз 1ш сонгон бэлэг болгон аваарай.\n 89003184, 89003176",
+      "body": "Marvis Sensetive gum төрлөөс худалдан авалт бүрд доорх 2 бэлгээс сонголтоор бэлгэд аваарай.\n 25мл аяллын оо-с 1ш эсвэл\n Marvis шүдний сойз 1ш сонгон бэлэг болгон аваарай.\n 89003184, 89003176",
+      "image": "/images/articles/f5b2b5fc3dbef1.webp",
+      "publishedAt": "2025-02-17T05:45:33.688Z",
+      "sourceUrl": "https://luscinia.mn/posts/39125",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 38890,
+      "title": "Happy Valentine's Day",
+      "summary": "💖 FOR HIM",
+      "body": "💖 FOR HIM",
+      "image": "/images/articles/0d8bd0e7bec1ad.webp",
+      "publishedAt": "2025-02-10T03:20:01.031Z",
+      "sourceUrl": "https://luscinia.mn/posts/38890",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 36555,
+      "title": "NO SHAVE NOVEMBER гэж юу вэ?",
+      "summary": "No shave November буюу үс, сахлаа хусдаггүй 11-р сарын хөдөлгөөнийг анх 2009 онд АНУ, Чикаго хотод байрлах ХИЛЛ-н гэр бүлийнхэн хорт хавдрын эсрэг хандив цуглуулах санаачилгыг гарган Faceboo...",
+      "body": "No shave November буюу үс, сахлаа хусдаггүй 11-р сарын хөдөлгөөнийг анх 2009 онд АНУ, Чикаго хотод байрлах ХИЛЛ-н гэр бүлийнхэн хорт хавдрын эсрэг хандив цуглуулах санаачилгыг гарган Facebook хуудас нээж эхлүүлж байсан. Үүнээс хойш энэхүү хөдөлгөөн нь алдартай болж хорт хавдрын эсрэг олон төрлийн сангуудад ашиг тусаа өгдөг дэлхийн хэмжээний хөдөлгөөн болсон байна.\n Арваннэгдүгээр сард үсээ хусахгүй байх нь:\n Эрэгтэй хүмүүс өөрийн эрүүл мэндийн асуудалдаа анхаарах нь бага байдаг. Эмнэлэгт үзүүлэх, шинжилгээ өгөх, эм болон нэмэлт витамин авч уух зэрэг нь бага байдаг байна. Үүнээс үүдэн эрэгтэйчүүдийн түрүү булчирхайн хорт хавдар, төмсөгний хорт хавдар, сэтгэцийн эрүүл мэндийн асуудлууд үүсдэг.\n Тиймээс тус хөдөлгөөнийг энгийнээр тайлбарлавал сахал, үсээ засуулахгүй хэмнэсэн мөнгөөрөө эрчүүд өөрсдийн эрүүл мэнддээ анхаарах гэсэн утгатай юм.",
+      "image": "/images/articles/29951529be33d5.webp",
+      "publishedAt": "2024-11-13T06:29:55.292Z",
+      "sourceUrl": "https://luscinia.mn/posts/36555",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 30366,
+      "title": "MARVIS GARDEN COLLECTION ШИНЭЭР ХУДАЛДААЛАГДАЖ ЭХЭЛЛЭЭ!",
+      "summary": "MARVIS KISSING ROSE\n MARVIS DREAMY OSMANTHUS\n MARVIS SINUOUS LILY\n Цэцэгсийн анхилам амт, үнэрийг GARDEN COLLECTION-с мэдрээрэй.",
+      "body": "MARVIS KISSING ROSE\n MARVIS DREAMY OSMANTHUS\n MARVIS SINUOUS LILY\n Цэцэгсийн анхилам амт, үнэрийг GARDEN COLLECTION-с мэдрээрэй.",
+      "image": "/images/articles/dea92b4303916c.webp",
+      "publishedAt": "2024-04-09T07:27:47.002Z",
+      "sourceUrl": "https://luscinia.mn/posts/30366",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 28310,
+      "title": "Шүдний OO-ны таславчинд байралсан өнгөний код юуг илэрхийлдэг вэ?",
+      "summary": "Шүдний OO-ны таславчинд байралсан өнгөний кодны тухай үйлчлүүлэгчдэд хуурамч зөвлөгөө тодорхой хугацааны давтамжтайгаар интернетэд үе үе гарч ирсээр байна. Энэ мэдээлэл нь хэрэглэгчидыг нэлэ...",
+      "body": "Шүдний OO-ны таславчинд байралсан өнгөний кодны тухай үйлчлүүлэгчдэд хуурамч зөвлөгөө тодорхой хугацааны давтамжтайгаар интернетэд үе үе гарч ирсээр байна. Энэ мэдээлэл нь хэрэглэгчидыг нэлээн хугацаагаар интернетээр төөрөгдүүлж байна.\n Өнгөнүүдийн утга нь:\n Ногоон: Бүгд байгалийн\n Хөх: Байгалийн болон нэмэлт эмчилгээний\n Улаан: Байгалийн болон нэмэлт химийн найрлагатай\n Хар: Бүгд химийн найрлагатай\n ХАРАМСАЛТАЙ НЬ ЭДГЭЭР МЭДЭЭЛЛҮҮД БҮГД ХУДАЛ\n ӨНГӨТ ДӨРВӨЛЖНҮҮД ҮНЭНДЭЭ ШҮДНИЙ OO-НЫ НАЙРЛАГА БҮТЦИЙН ТУХАЙ ЮУГ Ч ИЛЭРХИЙЛДЭГГҮЙ БӨГӨӨД OO-Г ҮЙЛДВЭРЛЭХ ЯВЦАД ХЭРЭГЛЭГДДЭГ ТЭМДЭГЛЭГЭЭ ЮМ.\n Өнгөт тэмдгүүд нь цацраг гэрэл мэдрэгчүүдэд уншигдах зориулалттай ба өнгөний ялгаанаас хамаарч үйлдвэрийн машин тэдгээрийг тастах, тамгалах, нугалах, ангилах зэрэг үйлдлүүдийг хийхэд хэрэглэдэг байна. Эдгээр тэмдэглэгээнүүд нь маш олон өнгө байх бөгөөд зөвхөн ногоон, хөх, улаан, хар гэж заасан хязгаар байхгүй юм. Ялгаатай өнгүүд нь ялгаатай савлах эсвэл ялгаатай мэдрэгч машинуудад зориулсан байдаг. Өөрөөр хэлбэл, бүх өнгө зөвхөн нэг л утгатай үйлдвэрлэх машины үйл ажиллагааг зохицуулахад хэрэглэгдэг. Хэрэв та шүдний OO ямар найрлагатайг мэдэхийг хүсвэл OO-ны гадна сав дээр хэвлэгдсэн найрлагыг унших хэрэгтэй гэж танд зөвлөе.",
+      "image": "/images/articles/19690e1c5e98d3.webp",
+      "publishedAt": "2024-02-23T03:30:10.593Z",
+      "sourceUrl": "https://luscinia.mn/posts/28310",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 28239,
+      "title": "Та сахлаа хэр арчилдаг вэ?",
+      "summary": "Итали улсын тансаг зэрэглэлийн эрэгтэй сахал арчилгааны #Proraso брэндийн бүтээгдэхүүнүүдийг танилцуулж байна.\n \"Таны өдөр тутмын сахлын хамтрагч\" #proraso",
+      "body": "Итали улсын тансаг зэрэглэлийн эрэгтэй сахал арчилгааны #Proraso брэндийн бүтээгдэхүүнүүдийг танилцуулж байна.\n \"Таны өдөр тутмын сахлын хамтрагч\" #proraso",
+      "image": "/images/articles/070359755ca0a6.webp",
+      "publishedAt": "2024-02-22T09:39:39.578Z",
+      "sourceUrl": "https://luscinia.mn/posts/28239",
+      "socialUrl": "https://www.facebook.com/Marvis.Mongolia"
+    }
+  ],
+  "banners": [
+    {
+      "id": 27539,
+      "title": "PRORASA Сахал арчилгааны бүтээгдэхүүн.",
+      "description": "\"Таны өдөр тутмын сахлын хамтрагч\" #proraso",
+      "image": "/images/banners/5dbbc1b668fe4c.webp",
+      "url": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 27529,
+      "title": "MARVIS CARE COLLECTION!",
+      "description": "MARVIS CARE COLLECTION!",
+      "image": "/images/banners/5d15a72695d4e5.webp",
+      "url": "https://www.facebook.com/Marvis.Mongolia"
+    },
+    {
+      "id": 27525,
+      "title": "MARVIS GARDEN COLLECTION AVAILABLE NOW!",
+      "description": "MARVIS GARDEN COLLECTION AVAILABLE NOW!",
+      "image": "/images/banners/406166bf508620.webp",
+      "url": "https://www.facebook.com/Marvis.Mongolia"
+    }
+  ],
+  "products": [
+    {
+      "id": 710090,
+      "sku": "411152",
+      "name": "Marvis Aquatic Mint 75ml ФТОРГҮЙ төрөл",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 37500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "aquatic-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/57015841a504cd.webp",
+      "images": [
+        "/images/products/57015841a504cd.webp"
+      ],
+      "description": "Marvis Aquatic Mint 75ml ФТОРГҮЙ төрөл",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/710090"
+    },
+    {
+      "id": 710089,
+      "sku": "411151",
+      "name": "Marvis Whitening Mint 75ml ФТОРГҮЙ төрөл",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 47500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "whitening-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/636c5f24cb770c.webp",
+      "images": [
+        "/images/products/636c5f24cb770c.webp"
+      ],
+      "description": "Marvis Whitening Mint 75ml ФТОРГҮЙ төрөл",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/710089"
+    },
+    {
+      "id": 459009,
+      "sku": "411282",
+      "name": "Marvis DREAMY OSMANTHUS 75ML",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 42000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "dreamy-osmanthus",
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/06678aa99ded21.webp",
+      "images": [
+        "/images/products/06678aa99ded21.webp",
+        "/images/products/cbab099278be58.webp",
+        "/images/products/6a0ca0cad5c36d.webp"
+      ],
+      "description": "Хэрвээ амны хөндийн үнэртэй ус байсан бол энэ нь таны дуртай үнэр байх болно. Османтусын цэцгийн мөн чанар нь Италийн сонгодог маргад гаа, амтат гаа зэрэгтэй хэрхэн зохьцож байгааг мэдрээрэй.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/459009"
+    },
+    {
+      "id": 435874,
+      "sku": "411331",
+      "name": "Marvis Whitening Mint 25ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "whitening-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/a685595159e7f7.webp",
+      "images": [
+        "/images/products/a685595159e7f7.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Цайруулах мөсөн гаа амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169595/435874"
+    },
+    {
+      "id": 435873,
+      "sku": "411268",
+      "name": "Marvis 2021 Flavours box CLWC 25ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "gift-sets",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 49500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/0838cf8dbc7d8e.webp",
+      "images": [
+        "/images/products/0838cf8dbc7d8e.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны бэлгийн багц — Marvis 2021 Flavours box CLWC 25ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/435873"
+    },
+    {
+      "id": 435868,
+      "sku": "411100",
+      "name": "Marvis 7 Flavours box 25ml GIFT PACK",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "gift-sets",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 126500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/d97a4bb3f883f0.webp",
+      "images": [
+        "/images/products/d97a4bb3f883f0.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны бэлгийн багц — Marvis 7 Flavours box 25ml GIFT PACK.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169595/435868"
+    },
+    {
+      "id": 433340,
+      "sku": "411163",
+      "name": "Marvis Black Forest 75ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "black-forest",
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/fb9dff68efe1f8.webp",
+      "images": [
+        "/images/products/fb9dff68efe1f8.webp",
+        "/images/products/344bbed9e00466.webp"
+      ],
+      "description": "Шинэ мэдрэмжийг эрэлхийлж буй хүмүүст зориулав. Шинэхэн гаа суурь нь интоорын жимслэг, чихэрлэг ноотнууд, хар шоколад, марципан болон амареттогийн ул мөр бүхий халуун дулаан ноотоор бүрхэгдсэн байдаг.\n Бүхнээс давсан сэтгэл ханамжийн амтыг танд үлдээнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/433340"
+    },
+    {
+      "id": 433339,
+      "sku": "411176",
+      "name": "Marvis Cinnamon Mint 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "cinnamon-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/0b56f39c662818.webp",
+      "images": [
+        "/images/products/0b56f39c662818.webp"
+      ],
+      "description": "Шанцайны чамин амтлаг амт нь гааны эрчимтэй эрчтэй төгс нийцсэн. Дорнын агаартай гайхалтай цохисон тансаг үнэрт амтыг үлдээнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/433339"
+    },
+    {
+      "id": 433332,
+      "sku": "411162",
+      "name": "Marvis Orange Blossom Bloom 75ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "orange-blossom",
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/529b98c24df35a.webp",
+      "images": [
+        "/images/products/529b98c24df35a.webp",
+        "/images/products/b791a83a1cbf89.webp",
+        "/images/products/88b10a33d06e55.webp"
+      ],
+      "description": "Үнэр амтны хамгийн гоё хослол. Жүрж болон нимбэгний цэцэгний болон жимслэг шинэхэн ноотыг гааны сэнгэнэсэн амттай нийцүүлэн төгсрүүлсэн амт. Энэхүү амттлаг үнэр амт нь нэгэн том тансаг амттаны баглаа юм.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/433332"
+    },
+    {
+      "id": 433330,
+      "sku": "411170",
+      "name": "Marvis Classic Strong Mint 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": true,
+      "flavorKey": "classic-strong-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/a7450c3304e9de.webp",
+      "images": [
+        "/images/products/a7450c3304e9de.webp",
+        "/images/products/b672a8cceaaee3.webp",
+        "/images/products/40351a45fcee6b.webp",
+        "/images/products/06bc5dee1d1c19.webp",
+        "/images/products/a29a27b2316c3f.webp",
+        "/images/products/2704f194dfd1d4.webp"
+      ],
+      "description": "Марвисийн хамгийн сонгодог амт.\n Гааны амт нь хязгааргүй хүчтэй, удаан үргэлжилсэн шинэлэг байдлыг үлдээдэг",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/433330"
+    },
+    {
+      "id": 433314,
+      "sku": "411174",
+      "name": "Marvis amarelli licorice mint 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 42000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "amarelli-licorice",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/adca6057aaa506.webp",
+      "images": [
+        "/images/products/adca6057aaa506.webp",
+        "/images/products/0ff1a31a9c48ef.webp",
+        "/images/products/55710238b7a076.webp",
+        "/images/products/5b34cd24dff8e1.webp"
+      ],
+      "description": "1731 оноос хойш \"дэлхийн хамгийн шилдэг чихэр өвс\" үйлдвэрлэдгээрээ алдартай Amarelli-тэй хамтран хийсэн Marvis Amarelli Licorice шүдний оо нь чихэр өвсний сэнгэнэсэн, сэтгэл татам амтыг гаатай хослуулсан тансаг, гайхалтай үнэрийг бий болгосон.\nЦагаан, хамгаалагдсан шүд, өдрийн турш цэвэр амьсгал, шүд цоорох, шүдний чулуу, өнгөр үүсэхээс сэргийлнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/433314"
+    },
+    {
+      "id": 433313,
+      "sku": "411175",
+      "name": "Marvis Jasmin Mint 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": true,
+      "flavorKey": "jasmin-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/1e4602cf673eba.webp",
+      "images": [
+        "/images/products/1e4602cf673eba.webp",
+        "/images/products/370e4bf1aca8eb.webp",
+        "/images/products/a090193ac82b5b.webp",
+        "/images/products/b29fce4467fc21.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Мэлрэг цэцэг ба гаа амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/433313"
+    },
+    {
+      "id": 433309,
+      "sku": "411074",
+      "name": "Marvis Toothbrush soft",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothbrushes",
+      "subCategoryLabel": "Шүдний сойз",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/35d06435cb97c9.webp",
+      "images": [
+        "/images/products/35d06435cb97c9.webp",
+        "/images/products/f3c9607becd656.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны шүдний сойз — Marvis Toothbrush soft.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169583/433309"
+    },
+    {
+      "id": 433307,
+      "sku": "411067",
+      "name": "Marvis Toothbrush",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothbrushes",
+      "subCategoryLabel": "Шүдний сойз",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/ad6c7451dd3627.webp",
+      "images": [
+        "/images/products/ad6c7451dd3627.webp",
+        "/images/products/03bcad276bc663.webp",
+        "/images/products/764292f599b3dd.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны шүдний сойз — Marvis Toothbrush.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169583/433307"
+    },
+    {
+      "id": 330290,
+      "sku": "411181",
+      "name": "Marvis SMOKERS WHITENING MINT 85ML",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 49500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": true,
+      "flavorKey": "smokers-whitening",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/6764e4444bdeb2.webp",
+      "images": [
+        "/images/products/6764e4444bdeb2.webp",
+        "/images/products/e00a24798b41d2.webp",
+        "/images/products/b51c8eaa58d47b.webp"
+      ],
+      "description": "Цагаан, гялалзсан инээмсэглэлийн хувьд Марвис цайруулах үйлчилгээтэй гааны амттай оо нь тамхи татахаас үүссэн шарлалт, өнгөр, тамхины амт үнэр, хоол хүнс, кофе, цай, ундаанаас үүдэлтэй толбыг арилгаж, шүдний байгалийн өнгийг сэргээдэг. \"Сэрүүн\" гааны амт нь хүчтэй, мартагдашгүй шинэлэг байдлыг үлдээдэг.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/330290"
+    },
+    {
+      "id": 330289,
+      "sku": "411161",
+      "name": "Marvis WHITENING MINT 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 49500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": true,
+      "flavorKey": "whitening-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/4e64515645b5d9.webp",
+      "images": [
+        "/images/products/4e64515645b5d9.webp",
+        "/images/products/ad5730bf5389ad.webp",
+        "/images/products/fdf6bfe1f87e6c.webp"
+      ],
+      "description": "Marvis цайруулагчтай, гааны амттай оо нь нарийн тэнцвэржүүлсэн найрлагатай шүдний байгалийн гялалзсан өнгийг өдөр ирэх тутам сэргээхэд тусалдаг. \"Сэрүүн\" гааны амт нь удаан хугацааны туршид шинэлэг мэдрэмжийг өгдөг.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/330289"
+    },
+    {
+      "id": 330288,
+      "sku": "411242",
+      "name": "Marvis SENSITIVE GUM 75ML",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 49500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": true,
+      "flavorKey": "sensitive-gums",
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/2954a3777c337b.webp",
+      "images": [
+        "/images/products/2954a3777c337b.webp",
+        "/images/products/30d972fb1a2e18.webp"
+      ],
+      "description": "#Marvis брэндийн эмчилгээний зориулалттай бүтээгдэхүүн Sensitive Gums gentle mint шүдний ОО.\n Эмчилгээний зориулалттай (Буйлны үрэвсэл, зовиураас сэргийлнэ)\n Гиалуроны хүчил (гиалуроны хүчил нь хамгаалалтын болон нөхөн сэргээх үйлчилгээтэй)\n Буйлны үрэвсэл, эмзэгшилд баяртай гэж хэлцгээе!",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/330288"
+    },
+    {
+      "id": 330283,
+      "sku": "428011",
+      "name": "Tenax pomade matte base 125ml",
+      "brandSlug": "tenax",
+      "brandName": "TENAX",
+      "subCategorySlug": "pomade",
+      "subCategoryLabel": "Үсний помад",
+      "price": 65000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "hair-styling"
+      ],
+      "thumbnail": "/images/products/8bbed99978a8e4.webp",
+      "images": [
+        "/images/products/8bbed99978a8e4.webp"
+      ],
+      "description": "Италийн TENAX брэндийн албан ёсны үсний помад — Tenax pomade matte base 125ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169591/330283"
+    },
+    {
+      "id": 953276,
+      "sku": "400615",
+      "name": "Proraso Shaving Cream Tube 500ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 105000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/e09bcc76f29a24.webp",
+      "images": [
+        "/images/products/e09bcc76f29a24.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахал хусалт — Proraso Shaving Cream Tube 500ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/953276"
+    },
+    {
+      "id": 953274,
+      "sku": "400787",
+      "name": "Proraso After Shave Balm CV 100m",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 46200,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/cf25c8b0ec8985.webp",
+      "images": [
+        "/images/products/cf25c8b0ec8985.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахлын дараах арчилгаа — Proraso After Shave Balm CV 100m.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953274"
+    },
+    {
+      "id": 953271,
+      "sku": "400737",
+      "name": "Proraso duopack B+S CV /7370/",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 50050,
+      "compareAtPrice": 100100,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/7aa8b7d43f5104.webp",
+      "images": [
+        "/images/products/7aa8b7d43f5104.webp",
+        "/images/products/a9fa19f903c697.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso duopack B+S CV /7370/.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953271"
+    },
+    {
+      "id": 953269,
+      "sku": "400627",
+      "name": "Proraso beard shampoo ws 500ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 52500,
+      "compareAtPrice": 105000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 30,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/5f438c74eb2100.webp",
+      "images": [
+        "/images/products/5f438c74eb2100.webp",
+        "/images/products/c7b7fede65762d.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахал арчилгаа — Proraso beard shampoo ws 500ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953269"
+    },
+    {
+      "id": 953267,
+      "sku": "400487",
+      "name": "Proraso Duo Pack T+B cbeards",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 37500,
+      "compareAtPrice": 75000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care",
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/f9711f5d661eba.webp",
+      "images": [
+        "/images/products/f9711f5d661eba.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso Duo Pack T+B cbeards.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953267"
+    },
+    {
+      "id": 953266,
+      "sku": "400486",
+      "name": "Proraso Duo Pack T+B sensitive",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 37500,
+      "compareAtPrice": 75000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 15,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/775d81d69c4854.webp",
+      "images": [
+        "/images/products/775d81d69c4854.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso Duo Pack T+B sensitive.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953266"
+    },
+    {
+      "id": 953264,
+      "sku": "400477",
+      "name": "Proraso Duo Pack+L cbeards X4",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 37500,
+      "compareAtPrice": 75000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 8,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care",
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/44e47918d1ef5f.webp",
+      "images": [
+        "/images/products/44e47918d1ef5f.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso Duo Pack+L cbeards X4.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953264"
+    },
+    {
+      "id": 953255,
+      "sku": "400383",
+      "name": "Proraso beard kit refreshing x3",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 95000,
+      "compareAtPrice": 190000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care",
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/9c90ed98b0314d.webp",
+      "images": [
+        "/images/products/9c90ed98b0314d.webp",
+        "/images/products/5615739a868793.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso beard kit refreshing x3.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953255"
+    },
+    {
+      "id": 953254,
+      "sku": "400382",
+      "name": "Proraso beard kit CV 2020 x3",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 95000,
+      "compareAtPrice": 190000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care",
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/d72c1da4d71874.webp",
+      "images": [
+        "/images/products/d72c1da4d71874.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso beard kit CV 2020 x3.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953254"
+    },
+    {
+      "id": 953253,
+      "sku": "400380",
+      "name": "Proraso beard kit WS 2019 x3",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 95000,
+      "compareAtPrice": 190000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care",
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/2f76d716a08f97.webp",
+      "images": [
+        "/images/products/2f76d716a08f97.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso beard kit WS 2019 x3.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953253"
+    },
+    {
+      "id": 952433,
+      "sku": "400372",
+      "name": "Proraso beard balm CV 100ml X6 /7325/",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 66000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 12,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/d21ef9f4081800.webp",
+      "images": [
+        "/images/products/d21ef9f4081800.webp"
+      ],
+      "description": "Сахлын тэжээлийн тос.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169578/952433"
+    },
+    {
+      "id": 952103,
+      "sku": "400740",
+      "name": "Proraso Beard Oil WS 30ml /1668/",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/e195b251667906.webp",
+      "images": [
+        "/images/products/e195b251667906.webp"
+      ],
+      "description": "Proraso сахалны тос нь силикон агуулаагүй, арьсны гүнд нэвтэрч, ургаж буй болон урт сахалыг зөөлрүүлж, тэжээл өгч хамгаална. Омега-3, Омега-6-аар баялаг хушга, наранцэцгийн тос нь сахал үсийг чийгшүүлж, эрүүлжүүлэх үйлчилгээтэй. Авокадо болон макадамия самарны тос нь нэмэлт хамгаалалт өгөхийн зэрэгцээ зөөлрүүлж, гялалзах үйлчилгээтэй. Мод ба Амтлагчийн эрэгтэй сүрчиг нь хуш модны зүрх, хадны сарнай, халуун ногоотой cumin, гүргэм, зөөлөн амтлаг ванилийн ноотуудтай нарийн модыг агуулдаг.\n • 97% байгалийн гаралтай орц найрлагатай\n • амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/952103"
+    },
+    {
+      "id": 942314,
+      "sku": "400268",
+      "name": "Proraso dispenser spray prof.X3 pcs / 2689",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "accessories",
+      "subCategoryLabel": "Мэргэжлийн хэрэгсэл",
+      "price": 3800,
+      "compareAtPrice": 38000,
+      "discountPercent": 90,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/91e1e928a91929.webp",
+      "images": [
+        "/images/products/91e1e928a91929.webp",
+        "/images/products/479567ad942469.webp"
+      ],
+      "description": "Proraso тоник шүршигч хошуу",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/942314"
+    },
+    {
+      "id": 900188,
+      "sku": "400366",
+      "name": "Proraso vintage select toccasana 2020 X3",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 55000,
+      "compareAtPrice": 110000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/21db34b0d0291b.webp",
+      "images": [
+        "/images/products/21db34b0d0291b.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso vintage select toccasana 2020 X3.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/900188"
+    },
+    {
+      "id": 900187,
+      "sku": "400367",
+      "name": "Proraso vintage selection gino 2020 X3",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 55000,
+      "compareAtPrice": 110000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/c95ef29ed7b681.webp",
+      "images": [
+        "/images/products/c95ef29ed7b681.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso vintage selection gino 2020 X3.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/900187"
+    },
+    {
+      "id": 766779,
+      "sku": "411159",
+      "name": "Marvis mouthwash cinnamon mint 120ml / 1596 /",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "mouthwash",
+      "subCategoryLabel": "Ам зайлагч",
+      "price": 48000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "cinnamon-mint",
+      "routines": [
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/c3f6dfdf0716b7.webp",
+      "images": [
+        "/images/products/c3f6dfdf0716b7.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Шанцай ба сэргэг гаа амттай ам зайлагч. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/766779"
+    },
+    {
+      "id": 766778,
+      "sku": "411158",
+      "name": "Marvis mouthwash anise mint 120ml X6 / 1589 /",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "mouthwash",
+      "subCategoryLabel": "Ам зайлагч",
+      "price": 48000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "anise-mint",
+      "routines": [
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/59f460ae0fd520.webp",
+      "images": [
+        "/images/products/59f460ae0fd520.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Од гоньд ба сэргэг гаа амттай ам зайлагч. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/766778"
+    },
+    {
+      "id": 710091,
+      "sku": "411155",
+      "name": "Marvis Jasmin Mint 75ml ФТОРГҮЙ төрөл",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 37500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "jasmin-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/be5c008738921c.webp",
+      "images": [
+        "/images/products/be5c008738921c.webp"
+      ],
+      "description": "Marvis Jasmin Mint 75ml ФТОРГҮЙ төрөл",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/710091"
+    },
+    {
+      "id": 650048,
+      "sku": "400772",
+      "name": "Proraso eau de cologne CV 100ml Эрэгтэй ус",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 66000,
+      "compareAtPrice": 110000,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/30a8cea03c3816.webp",
+      "images": [
+        "/images/products/30a8cea03c3816.webp"
+      ],
+      "description": "Сахалын ус Cypress & Vetyver үнэртэй.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/650048"
+    },
+    {
+      "id": 650047,
+      "sku": "400771",
+      "name": "Proraso eau de cologne AL 100ml Эрэгтэй ус",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 66000,
+      "compareAtPrice": 110000,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/2b32f6fab4d1dd.webp",
+      "images": [
+        "/images/products/2b32f6fab4d1dd.webp"
+      ],
+      "description": "Сахалын ус Azur Lime үнэртэй.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/650047"
+    },
+    {
+      "id": 650046,
+      "sku": "400770",
+      "name": "Proraso eau de cologne WS 100ml Эрэгтэй ус",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 66000,
+      "compareAtPrice": 110000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/ef47ecffb544a4.webp",
+      "images": [
+        "/images/products/ef47ecffb544a4.webp"
+      ],
+      "description": "Сахалын ус Wood and Spices үнэртэй.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/650046"
+    },
+    {
+      "id": 631484,
+      "sku": "411353",
+      "name": "Marvis Mouthwash Jasmin mint 400ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "mouthwash",
+      "subCategoryLabel": "Ам зайлагч",
+      "price": 37500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "jasmin-mint",
+      "routines": [
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/061e24c1c40f38.webp",
+      "images": [
+        "/images/products/061e24c1c40f38.webp",
+        "/images/products/eba790cf9ada35.webp"
+      ],
+      "description": "Marvis ам зайлагч Жасмин цэцгийн амт үнэртэй. Шууд хэрэглэнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/631484"
+    },
+    {
+      "id": 631482,
+      "sku": "411352",
+      "name": "Marvis mouthwash sensitive gums 400ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "mouthwash",
+      "subCategoryLabel": "Ам зайлагч",
+      "price": 47500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "sensitive-gums",
+      "routines": [
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/836ab995159dc9.webp",
+      "images": [
+        "/images/products/836ab995159dc9.webp",
+        "/images/products/3ef7ecb9caeacd.webp"
+      ],
+      "description": "Marvis ам зайлагч, Эмзэг мэдрэг шүд болон буйлны үрэвслийг дарах үйлчилгээтэй. Шууд хэрэглэнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/631482"
+    },
+    {
+      "id": 631481,
+      "sku": "411351",
+      "name": "Marvis Mouthwash Whitening Mint 400ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "mouthwash",
+      "subCategoryLabel": "Ам зайлагч",
+      "price": 47500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "whitening-mint",
+      "routines": [
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/7f5f47936baf9f.webp",
+      "images": [
+        "/images/products/7f5f47936baf9f.webp",
+        "/images/products/4fb9c09b7ce797.webp"
+      ],
+      "description": "Marvis ам зайлагч цайруулах үйлчилгээтэй. Шууд хэрэглэнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/631481"
+    },
+    {
+      "id": 631480,
+      "sku": "411350",
+      "name": "Marvis Mouthwash strong mint 400ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "mouthwash",
+      "subCategoryLabel": "Ам зайлагч",
+      "price": 37500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "classic-strong-mint",
+      "routines": [
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/d42af5f01059ed.webp",
+      "images": [
+        "/images/products/d42af5f01059ed.webp",
+        "/images/products/ba272f8870d610.webp"
+      ],
+      "description": "Marvis ам зайлагч хүчтэй гааны амттай. Шууд хэрэглэнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/631480"
+    },
+    {
+      "id": 530147,
+      "sku": "403085",
+      "name": "VALOBRA Le Classiche 1903",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "collections",
+      "subCategoryLabel": "Цуглуулга",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/d96ef76e49963e.webp",
+      "images": [
+        "/images/products/d96ef76e49963e.webp",
+        "/images/products/6a673dbba2a6fb.webp"
+      ],
+      "description": "Итали брэнд VALOBRA-ийн \"Le Classiche 1903\" цувралын хатуу савангийн багц.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530147"
+    },
+    {
+      "id": 530146,
+      "sku": "403084",
+      "name": "Valobra Gift Box RESEDA 5X45G",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "gift-boxes",
+      "subCategoryLabel": "Бэлгийн хайрцаг",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/855c2218bd628a.webp",
+      "images": [
+        "/images/products/855c2218bd628a.webp",
+        "/images/products/d9c0d903f4ac5b.webp"
+      ],
+      "description": "100% байгалийн гаралтай хатуу саван",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530146"
+    },
+    {
+      "id": 530145,
+      "sku": "403083",
+      "name": "Valobra Gift Box PRIMULA 5X45G",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "gift-boxes",
+      "subCategoryLabel": "Бэлгийн хайрцаг",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/6eef719fde918a.webp",
+      "images": [
+        "/images/products/6eef719fde918a.webp",
+        "/images/products/e219e3b282c292.webp"
+      ],
+      "description": "100% байгалийн гаралтай хатуу саван",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530145"
+    },
+    {
+      "id": 530142,
+      "sku": "403005",
+      "name": "Valobra ASSOLUTA bar soap",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "soap",
+      "subCategoryLabel": "Гар хийцийн саван",
+      "price": 27500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/18ed983f3e9215.webp",
+      "images": [
+        "/images/products/18ed983f3e9215.webp"
+      ],
+      "description": "Итали улсад гар аргаар үйлдвэрлэгддэг Valobra брэндийн PRATOLINA төрөл нь з өөлөн, эмзэг арьсанд нэн тохиромжтой shea цөцгийн тос бүхий саван юм.\n Пачулигийн суурь дээр суурилагдсан сарнайн цэцгийн анхилуун үнэртэй эмэгтэйлэг шинжийг тэр чигтээ агуулсан саван.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530142"
+    },
+    {
+      "id": 530141,
+      "sku": "403004",
+      "name": "Valobra PRATOLINA bar soap",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "soap",
+      "subCategoryLabel": "Гар хийцийн саван",
+      "price": 27500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 12,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/6bc84d3d694554.webp",
+      "images": [
+        "/images/products/6bc84d3d694554.webp"
+      ],
+      "description": "Итали улсад гар аргаар үйлдвэрлэгддэг Valobra брэндийн PRATOLINA төрөл нь уламжлалт аргаар гаргаж авдаг бөгөөд бүх төрлийн арьсанд зориулсан хатуу саван юм. Зэрлэг цэцэгийн анхилуун үнэртэй, витамин, лецитинаар баяжуулж өгсөн.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530141"
+    },
+    {
+      "id": 530140,
+      "sku": "403003",
+      "name": "Valobra PRIMULA bar soap",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "soap",
+      "subCategoryLabel": "Гар хийцийн саван",
+      "price": 27500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 11,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/b4159bc384d460.webp",
+      "images": [
+        "/images/products/b4159bc384d460.webp"
+      ],
+      "description": "Итали улсад гар аргаар үйлдвэрлэгддэг Valobra брэндийн PRIMULA төрөл нь уламжлалт аргаар гаргаж авсан хүүхдийн саван юм. Бусад савантай харьцуулахад шүлт багатай, тослог чанар ихтэй тул арьсыг цочроохгүйгээр илүү их чийгшил өгдөг.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530140"
+    },
+    {
+      "id": 530139,
+      "sku": "403002",
+      "name": "Valobra RESEDA bar soap",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "soap",
+      "subCategoryLabel": "Гар хийцийн саван",
+      "price": 27500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 12,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/79e2ccc0063ec4.webp",
+      "images": [
+        "/images/products/79e2ccc0063ec4.webp"
+      ],
+      "description": "Итали улсад гар аргаар үйлдвэрлэгддэг Valobra брэндийн RESEDA төрөл нь бүх төрлийн арьсанд зориулсан улаан буудайн тосны найрлагатай хатуу саван юм.\n Хүйтний улиралд хэрэгдэхэд илүү тохиромжтой.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530139"
+    },
+    {
+      "id": 530137,
+      "sku": "403001",
+      "name": "Valobra LATTUGA bar soap",
+      "brandSlug": "valobra",
+      "brandName": "VALOBRA",
+      "subCategorySlug": "soap",
+      "subCategoryLabel": "Гар хийцийн саван",
+      "price": 27500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 12,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/8948c5a8535173.webp",
+      "images": [
+        "/images/products/8948c5a8535173.webp"
+      ],
+      "description": "Итали улсад гар аргаар үйлдвэрлэгддэг Valobra брэндийн LATTUGA төрөл нь эмзэг арьсанд зориулсан, арьсийг зөөлрүүлж, тайвшруулж, чийгшүүлд өгөх үйлчилгээтэй саван юм.\n Мөн та нүүрний будагаа ч хүртэл арилгах боломжтой.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169579/530137"
+    },
+    {
+      "id": 502622,
+      "sku": "LS-502622",
+      "name": "Marvis Classic Strong Mint 25ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 18000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "classic-strong-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/e2f3cee70fe155.webp",
+      "images": [
+        "/images/products/e2f3cee70fe155.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Сонгодог хүчтэй гаа амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/502622"
+    },
+    {
+      "id": 436094,
+      "sku": "411332",
+      "name": "Marvis Aquatic Mint 25ML",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 18000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "aquatic-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/09f8d0a062a1b5.webp",
+      "images": [
+        "/images/products/09f8d0a062a1b5.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Далайн сэргэг амт амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169595/436094"
+    },
+    {
+      "id": 434437,
+      "sku": "400256",
+      "name": "PRORASO OLD STYLE MILITARY BRUSH",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "accessories",
+      "subCategoryLabel": "Мэргэжлийн хэрэгсэл",
+      "price": 31200,
+      "compareAtPrice": 52000,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 15,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/3d3a4925f22b0d.webp",
+      "images": [
+        "/images/products/3d3a4925f22b0d.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны мэргэжлийн хэрэгсэл — PRORASO OLD STYLE MILITARY BRUSH.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434437"
+    },
+    {
+      "id": 434427,
+      "sku": "400270",
+      "name": "Proraso Shavette X1",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "accessories",
+      "subCategoryLabel": "Мэргэжлийн хэрэгсэл",
+      "price": 101750,
+      "compareAtPrice": 203500,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 15,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": true,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/65344cd5fa381d.webp",
+      "images": [
+        "/images/products/65344cd5fa381d.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны мэргэжлийн хэрэгсэл — Proraso Shavette X1.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169588/434427"
+    },
+    {
+      "id": 434425,
+      "sku": "400370",
+      "name": "Proraso Beard Balm WS 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 39600,
+      "compareAtPrice": 66000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/dd88ac74f2c735.webp",
+      "images": [
+        "/images/products/dd88ac74f2c735.webp"
+      ],
+      "description": "Proraso сахалын бальзам нь шинэ сахал ургахтай холбоотой аливаа загатнах, таагүй мэдрэмжийг арилгах, богино сахалыг тэжээж, эрүүлжүүлэх зорилготой юм. Арьсны өнгө, уян хатан байдал, чийгшлийг сэргээж, чийгийг түгжиж өгдөг ангижруулагчаар баялаг бүтээгдэхүүн юм.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434425"
+    },
+    {
+      "id": 434421,
+      "sku": "400431",
+      "name": "Proraso Shave Foam sensitive 300ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 18000,
+      "compareAtPrice": 30000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/dce0f562a0bc69.webp",
+      "images": [
+        "/images/products/dce0f562a0bc69.webp"
+      ],
+      "description": "Байгалийн гаралтай орц найрлагаар баяжуулсан\n • Өтгөн, баялаг бүтэцтэй\n • Сахлын хутганы гулсалтыг сайжруулна\n • Эвкалипт тос, ментолоор баяжуулна\n • Сэргээх үйлчилгээтэй\n Proraso Green сэргээгч сахлын хөөс нь сахлын хутганы гулсалтыг сайжруулдаг байгалийн гаралтай орц найрлагаар баяжуулж хөөсний өтгөн байдлыг онцгой болгодог. Түүний найрлага нь эвкалипт тос, гааны шинж чанаруудын ачаар цэвэршүүлэх, тайвшруулах үйлчилгээтэй, тааламжтай сэргээгч нөлөөг хослуулах зориулалттай.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434421"
+    },
+    {
+      "id": 434419,
+      "sku": "400437",
+      "name": "Proraso Shave Foam Coarse Beards 300ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 18000,
+      "compareAtPrice": 30000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving",
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/136bcb106d8e7b.webp",
+      "images": [
+        "/images/products/136bcb106d8e7b.webp"
+      ],
+      "description": "Байгалийн гаралтай орц найрлагаар баяжуулсан\n • Өтгөн, баялаг бүтэцтэй\n • Сахлын хутганы гулсалтыг сайжруулна\n • Эвкалипт тос, ментолоор баяжуулна\n • Сэргээх үйлчилгээтэй\n Proraso Green сэргээгч сахлын хөөс нь сахлын хутганы гулсалтыг сайжруулдаг байгалийн гаралтай орц найрлагаар баяжуулж хөөсний өтгөн байдлыг онцгой болгодог. Түүний найрлага нь эвкалипт тос, гааны шинж чанаруудын ачаар цэвэршүүлэх, тайвшруулах үйлчилгээтэй, тааламжтай сэргээгч нөлөөг хослуулах зориулалттай.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434419"
+    },
+    {
+      "id": 434418,
+      "sku": "400448",
+      "name": "Proraso Shaving Foam protective 300ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 18000,
+      "compareAtPrice": 30000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/5d546c730fd494.webp",
+      "images": [
+        "/images/products/5d546c730fd494.webp"
+      ],
+      "description": "Байгалийн гаралтай орц найрлагаар баяжуулсан\n • Өтгөн, баялаг бүтэцтэй\n • Сахлын хутганы гулсалтыг сайжруулна\n • Эвкалипт тос, ментолоор баяжуулна\n • Сэргээх үйлчилгээтэй\n Proraso Green сэргээгч сахлын хөөс нь сахлын хутганы гулсалтыг сайжруулдаг байгалийн гаралтай орц найрлагаар баяжуулж хөөсний өтгөн байдлыг онцгой болгодог. Түүний найрлага нь эвкалипт тос, гааны шинж чанаруудын ачаар цэвэршүүлэх, тайвшруулах үйлчилгээтэй, тааламжтай сэргээгч нөлөөг хослуулах зориулалттай.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434418"
+    },
+    {
+      "id": 434416,
+      "sku": "400445",
+      "name": "Proraso New Shaving Foam refresh 300ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 18000,
+      "compareAtPrice": 30000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/225877cda60fca.webp",
+      "images": [
+        "/images/products/225877cda60fca.webp"
+      ],
+      "description": "• Байгалийн гаралтай орц найрлагаар баяжуулсан\n • Өтгөн, баялаг бүтэцтэй\n • Сахлын хутганы гулсалтыг сайжруулна\n • Эвкалипт тос, ментолоор баяжуулна\n • Сэргээх үйлчилгээтэй\n Proraso Green сэргээгч сахлын хөөс нь сахлын хутганы гулсалтыг сайжруулдаг байгалийн гаралтай орц найрлагаар баяжуулж хөөсний өтгөн байдлыг онцгой болгодог. Түүний найрлага нь эвкалипт тос, гааны шинж чанаруудын ачаар цэвэршүүлэх, тайвшруулах үйлчилгээтэй, тааламжтай сэргээгч нөлөөг хослуулах зориулалттай.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434416"
+    },
+    {
+      "id": 434391,
+      "sku": "400500",
+      "name": "Proraso Preshave Refreshing 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 17820,
+      "compareAtPrice": 29700,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/628752e391b11f.webp",
+      "images": [
+        "/images/products/628752e391b11f.webp"
+      ],
+      "description": "PRORASO ЗӨӨЛГӨГЧ, ТАЙВШРУУЛАГЧ САХЛЫН ӨМНӨХ тос 100 мл сахлын өмнөх тос: хамгийн өтгөн, хатуу сахлыг хусахад зөөлрүүлж хусахад хялбар болгодог..",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434391"
+    },
+    {
+      "id": 434385,
+      "sku": "400510",
+      "name": "Proraso Soap Tube Refresh 150ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/38b69981f2ca26.webp",
+      "images": [
+        "/images/products/38b69981f2ca26.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахал хусалт — Proraso Soap Tube Refresh 150ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434385"
+    },
+    {
+      "id": 434383,
+      "sku": "400513",
+      "name": "Proraso Soap Tube Protective 150ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 14,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/dda493277e636a.webp",
+      "images": [
+        "/images/products/dda493277e636a.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахал хусалт — Proraso Soap Tube Protective 150ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434383"
+    },
+    {
+      "id": 434381,
+      "sku": "400570",
+      "name": "Proraso Lotion Alcol Refreshing 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 33000,
+      "compareAtPrice": 55000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/c08e9ce014b25b.webp",
+      "images": [
+        "/images/products/c08e9ce014b25b.webp"
+      ],
+      "description": "• Хөнгөн, сэргэг үнэртэй\n • Таны арьсыг сэргээж, чийгшүүлж, сэргээнэ\n • Гаа болон аллантоин агуулсан\n • Сахал хуссаны дараа арьсыг нөхөн сэргээхэд тусална\n • 100 мл-ийн шилэн сав\n Формула REFRESH | Proraso-ийн анхны цуврал бүх төрлийн сахал, арьсанд тохиромжтой.\n Гавар болон гааны шинж чанаруудыг агуулсан найрлага нь цэвэрлэх, өнгийг сэргээгч, сэргээх үйлчилгээтэй хослуулах зориулалттай.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434381"
+    },
+    {
+      "id": 434380,
+      "sku": "400572",
+      "name": "Proraso Lotion Alcol Coarsebeard 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 33000,
+      "compareAtPrice": 55000,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 9,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving",
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/df1db74b3e4f3b.webp",
+      "images": [
+        "/images/products/df1db74b3e4f3b.webp"
+      ],
+      "description": "• Хөнгөн, сэргэг үнэртэй\n • Таны арьсыг сэргээж, чийгшүүлж, сэргээнэ\n • Гаа болон аллантоин агуулсан\n • Сахал хуссаны дараа арьсыг нөхөн сэргээхэд тусална\n • 100 мл-ийн шилэн сав\n Формула REFRESH | Proraso-ийн анхны цуврал бүх төрлийн сахал, арьсанд тохиромжтой.\n Гавар болон гааны шинж чанаруудыг агуулсан найрлага нь цэвэрлэх, өнгийг сэргээгч, сэргээх үйлчилгээтэй хослуулах зориулалттай.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169588/434380"
+    },
+    {
+      "id": 434371,
+      "sku": "400580",
+      "name": "Proraso Aftershave Balm Refresh 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 33000,
+      "compareAtPrice": 55000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/166210c2b2e86f.webp",
+      "images": [
+        "/images/products/166210c2b2e86f.webp"
+      ],
+      "description": "Proraso сахалын бальзам нь шинэ сахал ургахтай холбоотой аливаа загатнах, таагүй мэдрэмжийг арилгах, богино сахалыг тэжээж, эрүүлжүүлэх зорилготой юм. Арьсны өнгө, уян хатан байдал, чийгшлийг сэргээж, чийгийг түгжиж өгдөг ангижруулагчаар баялаг бүтээгдэхүүн юм.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434371"
+    },
+    {
+      "id": 434370,
+      "sku": "400581",
+      "name": "Proraso Aftershave Balm Sensitive 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 33000,
+      "compareAtPrice": 55000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/c45888401cc03e.webp",
+      "images": [
+        "/images/products/c45888401cc03e.webp"
+      ],
+      "description": "Proraso сахалын бальзам нь шинэ сахал ургахтай холбоотой аливаа загатнах, таагүй мэдрэмжийг арилгах, богино сахалыг тэжээж, эрүүлжүүлэх зорилготой юм. Арьсны өнгө, уян хатан байдал, чийгшлийг сэргээж, чийгийг түгжиж өгдөг ангижруулагчаар баялаг бүтээгдэхүүн юм.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434370"
+    },
+    {
+      "id": 434369,
+      "sku": "400582",
+      "name": "Proraso Aftershave Balm Coarse 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 33000,
+      "compareAtPrice": 55000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/0e380623400008.webp",
+      "images": [
+        "/images/products/0e380623400008.webp"
+      ],
+      "description": "Proraso сахалын бальзам нь шинэ сахал ургахтай холбоотой аливаа загатнах, таагүй мэдрэмжийг арилгах, богино сахалыг тэжээж, эрүүлжүүлэх зорилготой юм. Арьсны өнгө, уян хатан байдал, чийгшлийг сэргээж, чийгийг түгжиж өгдөг ангижруулагчаар баялаг бүтээгдэхүүн юм.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434369"
+    },
+    {
+      "id": 434368,
+      "sku": "400590",
+      "name": "Proraso Shaving Brush",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "accessories",
+      "subCategoryLabel": "Мэргэжлийн хэрэгсэл",
+      "price": 34800,
+      "compareAtPrice": 58000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/9c8b3acd168638.webp",
+      "images": [
+        "/images/products/9c8b3acd168638.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны мэргэжлийн хэрэгсэл — Proraso Shaving Brush.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434368"
+    },
+    {
+      "id": 434359,
+      "sku": "400591",
+      "name": "Proraso Razor Cut Repair Gel 10ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 6600,
+      "compareAtPrice": 11000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/17ff659bf4e37a.webp",
+      "images": [
+        "/images/products/17ff659bf4e37a.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахлын дараах арчилгаа — Proraso Razor Cut Repair Gel 10ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434359"
+    },
+    {
+      "id": 434325,
+      "sku": "400741",
+      "name": "Proraso Beard Oil AL 30ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 30000,
+      "compareAtPrice": 60000,
+      "discountPercent": 50,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/5c76b069f4fa56.webp",
+      "images": [
+        "/images/products/5c76b069f4fa56.webp"
+      ],
+      "description": "Proraso сахалны тос нь силикон агуулаагүй, арьсны гүнд нэвтэрч, ургаж буй болон урт сахалыг зөөлрүүлж, тэжээл өгч хамгаална. Омега-3, Омега-6-аар баялаг хушга, наранцэцгийн тос нь сахал үсийг чийгшүүлж, эрүүлжүүлэх үйлчилгээтэй. Авокадо болон макадамия самарны тос нь нэмэлт хамгаалалт өгөхийн зэрэгцээ зөөлрүүлж, гялалзах үйлчилгээтэй. Мод ба Амтлагчийн эрэгтэй сүрчиг нь хуш модны зүрх, хадны сарнай, халуун ногоотой cumin, гүргэм, зөөлөн амтлаг ванилийн ноотуудтай нарийн модыг агуулдаг.\n • 97% байгалийн гаралтай орц найрлагатай\n • амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434325"
+    },
+    {
+      "id": 434324,
+      "sku": "400742",
+      "name": "Proraso Beard Oil CV 30ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 30000,
+      "compareAtPrice": 60000,
+      "discountPercent": 50,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/4e46decdb20d3d.webp",
+      "images": [
+        "/images/products/4e46decdb20d3d.webp"
+      ],
+      "description": "Proraso сахалны тос нь силикон агуулаагүй, арьсны гүнд нэвтэрч, ургаж буй болон урт сахалыг зөөлрүүлж, тэжээл өгч хамгаална. Омега-3, Омега-6-аар баялаг хушга, наранцэцгийн тос нь сахал үсийг чийгшүүлж, эрүүлжүүлэх үйлчилгээтэй. Авокадо болон макадамия самарны тос нь нэмэлт хамгаалалт өгөхийн зэрэгцээ зөөлрүүлж, гялалзах үйлчилгээтэй. Мод ба Амтлагчийн эрэгтэй сүрчиг нь хуш модны зүрх, хадны сарнай, халуун ногоотой cumin, гүргэм, зөөлөн амтлаг ванилийн ноотуудтай нарийн модыг агуулдаг.\n • 97% байгалийн гаралтай орц найрлагатай\n • амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434324"
+    },
+    {
+      "id": 434314,
+      "sku": "400745",
+      "name": "Proraso Duo Pack Oil+Shampoo WS",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 58500,
+      "compareAtPrice": 117000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 38,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/7bda2b37676cd8.webp",
+      "images": [
+        "/images/products/7bda2b37676cd8.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso Duo Pack Oil+Shampoo WS.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169588/434314"
+    },
+    {
+      "id": 434313,
+      "sku": "400746",
+      "name": "Proraso Duo Pack Oil+Shampoo AL",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 58500,
+      "compareAtPrice": 117000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 37,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/005fbfcdcde7be.webp",
+      "images": [
+        "/images/products/005fbfcdcde7be.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso Duo Pack Oil+Shampoo AL.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169588/434313"
+    },
+    {
+      "id": 434304,
+      "sku": "400747",
+      "name": "Proraso duo pack Oil+Shampoo CV",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 58500,
+      "compareAtPrice": 117000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 38,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/2407ddfb00b770.webp",
+      "images": [
+        "/images/products/2407ddfb00b770.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso duo pack Oil+Shampoo CV.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169588/434304"
+    },
+    {
+      "id": 434302,
+      "sku": "400750",
+      "name": "Proraso Beard Shampoo WS 200ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 30000,
+      "compareAtPrice": 60000,
+      "discountPercent": 50,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/bbaa76a8eedae4.webp",
+      "images": [
+        "/images/products/bbaa76a8eedae4.webp"
+      ],
+      "description": "Proraso-ийн сахал угаагч нь сахал болон арьсанд зориулсан зөөлөн боловч үр дүнтэй цэвэрлэгч юм. Энэхүү хөөс багатай найрлага нь сахлыг зөөлрүүлж, толигор болгохын зэрэгцээ шороо, хог хаягдал, үнэрийг арилгана. Мод ба Амтлагчийн эрэгтэй сүрчиг нь хуш модны зүрх, хадны сарнай, халуун ногоотой cumin, гүргэм, зөөлөн амтлаг ванилийн ноотуудтай нарийн модыг агуулдаг.\n • 83% байгалийн гаралтай орц\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434302"
+    },
+    {
+      "id": 434301,
+      "sku": "400751",
+      "name": "Proraso Beard Shampoo AL 200ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 30000,
+      "compareAtPrice": 60000,
+      "discountPercent": 50,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": true,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/262f4ad4534a2e.webp",
+      "images": [
+        "/images/products/262f4ad4534a2e.webp"
+      ],
+      "description": "Proraso-ийн сахал угаагч нь сахал болон арьсанд зориулсан зөөлөн боловч үр дүнтэй цэвэрлэгч юм. Энэхүү хөөс багатай найрлага нь сахлыг зөөлрүүлж, толигор болгохын зэрэгцээ шороо, хог хаягдал, үнэрийг арилгана. Мод ба Амтлагчийн эрэгтэй сүрчиг нь хуш модны зүрх, хадны сарнай, халуун ногоотой cumin, гүргэм, зөөлөн амтлаг ванилийн ноотуудтай нарийн модыг агуулдаг.\n • 83% байгалийн гаралтай орц\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434301"
+    },
+    {
+      "id": 434299,
+      "sku": "400752",
+      "name": "Proraso Beard Shampoo CV 200ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 30000,
+      "compareAtPrice": 60000,
+      "discountPercent": 50,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/1b47ea7e78b1c1.webp",
+      "images": [
+        "/images/products/1b47ea7e78b1c1.webp"
+      ],
+      "description": "Proraso-ийн сахал угаагч нь сахал болон арьсанд зориулсан зөөлөн боловч үр дүнтэй цэвэрлэгч юм. Энэхүү хөөс багатай найрлага нь сахлыг зөөлрүүлж, толигор болгохын зэрэгцээ шороо, хог хаягдал, үнэрийг арилгана. Мод ба Амтлагчийн эрэгтэй сүрчиг нь хуш модны зүрх, хадны сарнай, халуун ногоотой cumin, гүргэм, зөөлөн амтлаг ванилийн ноотуудтай нарийн модыг агуулдаг.\n • 83% байгалийн гаралтай орц\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434299"
+    },
+    {
+      "id": 434282,
+      "sku": "400785",
+      "name": "Proraso After Shave Balm WS 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 33000,
+      "compareAtPrice": 55000,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/3c3388337886e7.webp",
+      "images": [
+        "/images/products/3c3388337886e7.webp"
+      ],
+      "description": "Proraso сахалын бальзам нь шинэ сахал ургахтай холбоотой аливаа загатнах, таагүй мэдрэмжийг арилгах, богино сахалыг тэжээж, эрүүлжүүлэх зорилготой юм. Арьсны өнгө, уян хатан байдал, чийгшлийг сэргээж, чийгийг түгжиж өгдөг ангижруулагчаар баялаг бүтээгдэхүүн юм.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434282"
+    },
+    {
+      "id": 434259,
+      "sku": "400803",
+      "name": "Proraso beard exfoliating paste 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 29040,
+      "compareAtPrice": 48400,
+      "discountPercent": 40,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": true,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/84902b27b3e691.webp",
+      "images": [
+        "/images/products/84902b27b3e691.webp"
+      ],
+      "description": "Энэхүү гуужуулагчийн нарийн нунтагласан бүйлс, самарны хальс нь сахлыг гүн цэвэрлэж, арьсны бохирдол, үхэжсэн эд эсийг зөөлрүүлэн гуужуулна. Мөн сахалтай эсэхээс үл хамааран өдөр тутмын нүүрний гуужуулагч болгон хэрэглэж болно.\n • 96% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434259"
+    },
+    {
+      "id": 434257,
+      "sku": "400810",
+      "name": "PRORASO PROFESSIONAL SHAVING MUG / хөөсний сав /",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "accessories",
+      "subCategoryLabel": "Мэргэжлийн хэрэгсэл",
+      "price": 21000,
+      "compareAtPrice": 42000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 12,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/3a18007e41d4c4.webp",
+      "images": [
+        "/images/products/3a18007e41d4c4.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны мэргэжлийн хэрэгсэл — PRORASO PROFESSIONAL SHAVING MUG / хөөсний сав /.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434257"
+    },
+    {
+      "id": 433331,
+      "sku": "411157",
+      "name": "Marvis Mouthwash Spearmint 120ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "mouthwash",
+      "subCategoryLabel": "Ам зайлагч",
+      "price": 48000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "spearmint",
+      "routines": [
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/3f98332232ceb9.webp",
+      "images": [
+        "/images/products/3f98332232ceb9.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Цэвэр ногоон гаа амттай ам зайлагч. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169584/433331"
+    },
+    {
+      "id": 433319,
+      "sku": "411173",
+      "name": "Marvis Ginger Mint 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "ginger-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/e1fe0ad278fd55.webp",
+      "images": [
+        "/images/products/e1fe0ad278fd55.webp",
+        "/images/products/277515f5317088.webp",
+        "/images/products/a2d46d3a276276.webp"
+      ],
+      "description": "Гааны сонгодог амтлаг амт нь цагаан гааны бага зэрэг халуун ногоотой нооттой нийлдэг: орчин үеийн амт, анхны, анхилуун үнэр.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/433319"
+    },
+    {
+      "id": 433311,
+      "sku": "411187",
+      "name": "Marvis Anise Mint 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "anise-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/b837625ea1f176.webp",
+      "images": [
+        "/images/products/b837625ea1f176.webp",
+        "/images/products/8b9c92717fdd8f.webp",
+        "/images/products/0a537aa7b1ed2b.webp"
+      ],
+      "description": "Од гоньдны сонирхолтой амтыг сэрүүн гаатай хослуулсан шинэлэг содон амтны мэдрэмжийг танд мэдрүүлнэ. Баялаг, тааламжтай тайлагдашгүй амтыг үлдээнэ.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169582/433311"
+    },
+    {
+      "id": 330287,
+      "sku": "428004",
+      "name": "TENAX GEL SUPER HOLD 100ML",
+      "brandSlug": "tenax",
+      "brandName": "TENAX",
+      "subCategorySlug": "hair-gel",
+      "subCategoryLabel": "Үсний гел",
+      "price": 42000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "hair-styling"
+      ],
+      "thumbnail": "/images/products/8ae2cde75c762f.webp",
+      "images": [
+        "/images/products/8ae2cde75c762f.webp"
+      ],
+      "description": "Италийн TENAX брэндийн албан ёсны үсний гел — TENAX GEL SUPER HOLD 100ML.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169591/330287"
+    },
+    {
+      "id": 330286,
+      "sku": "428005",
+      "name": "TENAX DAILY SHAMPOO 250 ML",
+      "brandSlug": "tenax",
+      "brandName": "TENAX",
+      "subCategorySlug": "styling",
+      "subCategoryLabel": "Үс арчилгаа & засалт",
+      "price": 35200,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "hair-styling"
+      ],
+      "thumbnail": "/images/products/9197f32f075b8f.webp",
+      "images": [
+        "/images/products/9197f32f075b8f.webp"
+      ],
+      "description": "Италийн TENAX брэндийн албан ёсны үс арчилгаа & засалт — TENAX DAILY SHAMPOO 250 ML.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169589/330286"
+    },
+    {
+      "id": 330285,
+      "sku": "428006",
+      "name": "TENAX POMADE STRONG BASE 125ML",
+      "brandSlug": "tenax",
+      "brandName": "TENAX",
+      "subCategorySlug": "pomade",
+      "subCategoryLabel": "Үсний помад",
+      "price": 65000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "hair-styling"
+      ],
+      "thumbnail": "/images/products/06d2ad5d8a45a6.webp",
+      "images": [
+        "/images/products/06d2ad5d8a45a6.webp"
+      ],
+      "description": "Италийн TENAX брэндийн албан ёсны үсний помад — TENAX POMADE STRONG BASE 125ML.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169591/330285"
+    },
+    {
+      "id": 330284,
+      "sku": "428007",
+      "name": "Tenax pomade extra strong base 125ml",
+      "brandSlug": "tenax",
+      "brandName": "TENAX",
+      "subCategorySlug": "pomade",
+      "subCategoryLabel": "Үсний помад",
+      "price": 65000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": false,
+      "stock": 20,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "hair-styling"
+      ],
+      "thumbnail": "/images/products/bc4483ebb62509.webp",
+      "images": [
+        "/images/products/bc4483ebb62509.webp"
+      ],
+      "description": "Италийн TENAX брэндийн албан ёсны үсний помад — Tenax pomade extra strong base 125ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169591/330284"
+    },
+    {
+      "id": 710088,
+      "sku": "411150",
+      "name": "Marvis Classic Strong Mint 75ml ФТОРГҮЙ төрөл",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 37500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "classic-strong-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/139b3fd1921b1e.webp",
+      "images": [
+        "/images/products/139b3fd1921b1e.webp",
+        "/images/products/279b5be7407378.webp"
+      ],
+      "description": "Marvis Classic Strong Mint 75ml ФТОРГҮЙ төрөл.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/710088"
+    },
+    {
+      "id": 459011,
+      "sku": "411281",
+      "name": "Marvis SINUOUS LILY 75ML",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 42000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "flavorKey": "sinuous-lily",
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/cc0073a7de32db.webp",
+      "images": [
+        "/images/products/cc0073a7de32db.webp",
+        "/images/products/7231b037e94d0c.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Сараана цэцэг ба зөөлөн гаа амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/459011"
+    },
+    {
+      "id": 953272,
+      "sku": "400786",
+      "name": "Proraso after shave balm AL 100m",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/839ba1b843505c.webp",
+      "images": [
+        "/images/products/839ba1b843505c.webp",
+        "/images/products/81d9ae5b347026.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахлын дараах арчилгаа — Proraso after shave balm AL 100m.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953272"
+    },
+    {
+      "id": 953268,
+      "sku": "400625",
+      "name": "Proraso Beard Oil 100ml w&s",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 68000,
+      "compareAtPrice": 136000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/dbb86da008f31c.webp",
+      "images": [
+        "/images/products/dbb86da008f31c.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахал арчилгаа — Proraso Beard Oil 100ml w&s.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169578/953268"
+    },
+    {
+      "id": 693060,
+      "sku": "411333",
+      "name": "Marvis Ginger Mint 25ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 18000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "ginger-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/377dc59e0a9e9e.webp",
+      "images": [
+        "/images/products/377dc59e0a9e9e.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Цагаан гааны дулаан амт амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/693060"
+    },
+    {
+      "id": 677893,
+      "sku": "LS-677893",
+      "name": "Marvis amarelli licorice mint 25",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 18000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "amarelli-licorice",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/2a6db9d718db21.webp",
+      "images": [
+        "/images/products/2a6db9d718db21.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Чихэр өвс ба сонгодог гаа амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/677893"
+    },
+    {
+      "id": 436097,
+      "sku": "411337",
+      "name": "Marvis Anise Mint 25ML",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 18000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "anise-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/720c2c00fe2779.webp",
+      "images": [
+        "/images/products/720c2c00fe2779.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Од гоньд ба сэргэг гаа амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169595/436097"
+    },
+    {
+      "id": 436096,
+      "sku": "411335",
+      "name": "Marvis Jasmin Mint 25ML",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 18000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "jasmin-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/5cf91a9c1e0d42.webp",
+      "images": [
+        "/images/products/5cf91a9c1e0d42.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Мэлрэг цэцэг ба гаа амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169595/436096"
+    },
+    {
+      "id": 435875,
+      "sku": "411338",
+      "name": "Marvis Smokers Whitening Mint 25ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "smokers-whitening",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/633f17f2967e53.webp",
+      "images": [
+        "/images/products/633f17f2967e53.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Толбо арилгах хүчтэй цайруулагч амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169595/435875"
+    },
+    {
+      "id": 435872,
+      "sku": "411262",
+      "name": "Marvis The Spicys Gift Set",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "gift-sets",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 46000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/8b95fb3f655c1b.webp",
+      "images": [
+        "/images/products/8b95fb3f655c1b.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны бэлгийн багц — Marvis The Spicys Gift Set.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/435872"
+    },
+    {
+      "id": 435871,
+      "sku": "411261",
+      "name": "Marvis The Sweets GIFT SET",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "gift-sets",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 46000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/f0eb36f9b76b59.webp",
+      "images": [
+        "/images/products/f0eb36f9b76b59.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны бэлгийн багц — Marvis The Sweets GIFT SET.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/435871"
+    },
+    {
+      "id": 435870,
+      "sku": "411236",
+      "name": "Marvis Tea Collection kit 3X25ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "gift-sets",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 49500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/9843aac5dc35e3.webp",
+      "images": [
+        "/images/products/9843aac5dc35e3.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны бэлгийн багц — Marvis Tea Collection kit 3X25ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/435870"
+    },
+    {
+      "id": 435869,
+      "sku": "411105",
+      "name": "Marvis 6 Flavours pack 25ml GIFT PACK",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "gift-sets",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 82500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/8674400c5adec7.webp",
+      "images": [
+        "/images/products/8674400c5adec7.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн албан ёсны бэлгийн багц — Marvis 6 Flavours pack 25ml GIFT PACK.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/435869"
+    },
+    {
+      "id": 434428,
+      "sku": "400258",
+      "name": "Proraso Moustache Comb and Brush",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "accessories",
+      "subCategoryLabel": "Мэргэжлийн хэрэгсэл",
+      "price": 15300,
+      "compareAtPrice": 25500,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/0409721d2eecf1.webp",
+      "images": [
+        "/images/products/0409721d2eecf1.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны мэргэжлийн хэрэгсэл — Proraso Moustache Comb and Brush.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169588/434428"
+    },
+    {
+      "id": 434423,
+      "sku": "400381",
+      "name": "Proraso Beard Kit AL",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "gift-kits",
+      "subCategoryLabel": "Бэлгийн багц",
+      "price": 114000,
+      "compareAtPrice": 190000,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care",
+        "gift-selection"
+      ],
+      "thumbnail": "/images/products/94e41a31d3ed45.webp",
+      "images": [
+        "/images/products/94e41a31d3ed45.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны бэлгийн багц — Proraso Beard Kit AL.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169588/434423"
+    },
+    {
+      "id": 434389,
+      "sku": "400501",
+      "name": "Proraso Preshave Sensitive skin 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 17820,
+      "compareAtPrice": 29700,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/91ae12670309ec.webp",
+      "images": [
+        "/images/products/91ae12670309ec.webp"
+      ],
+      "description": "PRORASO ЗӨӨЛГӨГЧ, ТАЙВШРУУЛАГЧ САХЛЫН ӨМНӨХ тос 100 мл сахлын өмнөх тос: хамгийн өтгөн, хатуу сахлыг хусахад зөөлрүүлж хусахад хялбар болгодог..",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434389"
+    },
+    {
+      "id": 434388,
+      "sku": "400502",
+      "name": "Proraso Preshave Coarse beards 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 17820,
+      "compareAtPrice": 29700,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": true,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving",
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/39e8b29a802b4f.webp",
+      "images": [
+        "/images/products/39e8b29a802b4f.webp"
+      ],
+      "description": "PRORASO ЗӨӨЛГӨГЧ, ТАЙВШРУУЛАГЧ САХЛЫН ӨМНӨХ тос 100 мл сахлын өмнөх тос: хамгийн өтгөн, хатуу сахлыг хусахад зөөлрүүлж хусахад хялбар болгодог..",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434388"
+    },
+    {
+      "id": 434387,
+      "sku": "400503",
+      "name": "Proraso Preshave Protective 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 17820,
+      "compareAtPrice": 29700,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/73803c8a2d9124.webp",
+      "images": [
+        "/images/products/73803c8a2d9124.webp"
+      ],
+      "description": "PRORASO ЗӨӨЛГӨГЧ, ТАЙВШРУУЛАГЧ САХЛЫН ӨМНӨХ тос 100 мл сахлын өмнөх тос: хамгийн өтгөн, хатуу сахлыг хусахад зөөлрүүлж хусахад хялбар болгодог..",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434387"
+    },
+    {
+      "id": 434384,
+      "sku": "400512",
+      "name": "Proraso Soap Tube Coarsebeards 150ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving",
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/5d8861aa66d911.webp",
+      "images": [
+        "/images/products/5d8861aa66d911.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахал хусалт — Proraso Soap Tube Coarsebeards 150ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434384"
+    },
+    {
+      "id": 434342,
+      "sku": "400620",
+      "name": "Proraso Shave Soap Jar Refresh 150ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 10560,
+      "compareAtPrice": 17600,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/ab1332d6807fdd.webp",
+      "images": [
+        "/images/products/ab1332d6807fdd.webp"
+      ],
+      "description": "Сахлын сойзтой хамт хэрэглэхэд мэдрэмтгий арьсанд зориулсан Proraso сахлын саван нь арьсыг сахлын хутганд түлэгдэхгүйгээр сайтар хусахад бэлтгэхийн тулд хэт тослог хөөсөөр хангадаг. Сахал хуссанаас үүссэн улайлтыг тайвшруулж, урьдчилан сэргийлэхэд тохиромжтой найрлага нь овъёосны будаа болон ногоон цайгаар баяжуулж тайвшруулж, зөөлрүүлэх үйлчилгээтэй бөгөөд эмзэг арьсанд тохиромжтой. Шохой, алимны цайвар, шинэхэн үнэртэй. Тусгай \"халуун саван\" аргаар хийсэн бөгөөд 10 хоногийн турш бага багаар боловсорч гүйцсэний дараа чийг нь ууршиж, бүтээгдэхүүн нь хатуу болж, илүү нягтралтай болдог ба сойзоор мэргэжлийн чанартай сахлын үсээ хусахад тохиромжтой.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Ямар ч парабен, фталат, силикон, ми\n мэдрэлийн тос, хиймэл өнгө эсвэл SLS\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434342"
+    },
+    {
+      "id": 434341,
+      "sku": "400621",
+      "name": "Proraso Shave Soap Jar Sensetive 150ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 10560,
+      "compareAtPrice": 17600,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/3747f3d3680b11.webp",
+      "images": [
+        "/images/products/3747f3d3680b11.webp"
+      ],
+      "description": "Сахлын сойзтой хамт хэрэглэхэд мэдрэмтгий арьсанд зориулсан Proraso сахлын саван нь арьсыг сахлын хутганд түлэгдэхгүйгээр сайтар хусахад бэлтгэхийн тулд хэт тослог хөөсөөр хангадаг. Сахал хуссанаас үүссэн улайлтыг тайвшруулж, урьдчилан сэргийлэхэд тохиромжтой найрлага нь овъёосны будаа болон ногоон цайгаар баяжуулж тайвшруулж, зөөлрүүлэх үйлчилгээтэй бөгөөд эмзэг арьсанд тохиромжтой. Шохой, алимны цайвар, шинэхэн үнэртэй. Тусгай \"халуун саван\" аргаар хийсэн бөгөөд 10 хоногийн турш бага багаар боловсорч гүйцсэний дараа чийг нь ууршиж, бүтээгдэхүүн нь хатуу болж, илүү нягтралтай болдог ба сойзоор мэргэжлийн чанартай сахлын үсээ хусахад тохиромжтой.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Ямар ч парабен, фталат, силикон, ми\n мэдрэлийн тос, хиймэл өнгө эсвэл SLS\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434341"
+    },
+    {
+      "id": 434332,
+      "sku": "400622",
+      "name": "Proraso Shave Soap Jar Coarse 150ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 10560,
+      "compareAtPrice": 17600,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/7f1dd856da2805.webp",
+      "images": [
+        "/images/products/7f1dd856da2805.webp"
+      ],
+      "description": "Сахлын сойзтой хамт хэрэглэхэд мэдрэмтгий арьсанд зориулсан Proraso сахлын саван нь арьсыг сахлын хутганд түлэгдэхгүйгээр сайтар хусахад бэлтгэхийн тулд хэт тослог хөөсөөр хангадаг. Сахал хуссанаас үүссэн улайлтыг тайвшруулж, урьдчилан сэргийлэхэд тохиромжтой найрлага нь овъёосны будаа болон ногоон цайгаар баяжуулж тайвшруулж, зөөлрүүлэх үйлчилгээтэй бөгөөд эмзэг арьсанд тохиромжтой. Шохой, алимны цайвар, шинэхэн үнэртэй. Тусгай \"халуун саван\" аргаар хийсэн бөгөөд 10 хоногийн турш бага багаар боловсорч гүйцсэний дараа чийг нь ууршиж, бүтээгдэхүүн нь хатуу болж, илүү нягтралтай болдог ба сойзоор мэргэжлийн чанартай сахлын үсээ хусахад тохиромжтой.\n • 91% байгалийн гаралтай орц найрлагатай\n • Харгислалгүй, амьтны гаралтай орц найрлагагүй\n • Ямар ч парабен, фталат, силикон, ми\n мэдрэлийн тос, хиймэл өнгө эсвэл SLS\n • Италид үйлдвэрлэсэн",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434332"
+    },
+    {
+      "id": 434331,
+      "sku": "400715",
+      "name": "Proraso Shaving Cream WS 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 14520,
+      "compareAtPrice": 24200,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/a45ce8adb5f368.webp",
+      "images": [
+        "/images/products/a45ce8adb5f368.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахал хусалт — Proraso Shaving Cream WS 100ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169585/434331"
+    },
+    {
+      "id": 434263,
+      "sku": "400790",
+      "name": "Proraso Hot Oil Beard Treat WS",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "beard-care",
+      "subCategoryLabel": "Сахал арчилгаа",
+      "price": 4620,
+      "compareAtPrice": 46200,
+      "discountPercent": 90,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "beard-care"
+      ],
+      "thumbnail": "/images/products/8c0b228b2d2679.webp",
+      "images": [
+        "/images/products/8c0b228b2d2679.webp"
+      ],
+      "description": "Урт сахал арчилгаанд тохиромжтой. Долоо хоног тутмын энэхүү арчилгаа нь хамгийн уян хатан, бүдүүн сахлыг хүртэл гүн чийгшүүлж, тэжээл өгч, засч, хугаралгүй эрүүл ургалтыг дэмжиждэ. Эрэгтэйлэг Мод, Амтлагчийн үнэрийг үлдээнэ.\n • Долоо хоногт нэг удаа эмчилгээ болон сахалдаа нэмэлт шаардлагатай үед хэрэглээрэй\n • 96% байгалийн гаралтай орц найрлагатай\n • амьтны гаралтай орц найрлагагүй\n • Парабен, фталат, силикон, эрдэс тос, хиймэл өнгө, SLS агуулаагүй\n • Арьс судлалын шинжилгээнд хамрагдсан\n • Итали улсад үйлдвэрлэсэн\n ХЭРЭГЛЭХ ЗӨВЛӨМЖ: Proraso нэг удаагийн шилийг бүлээн усанд 1 минут орчим дүрж тосыг шингэн болхыг хүлээнэ. Сахлаа бүлээн усаар норгож, Proraso тосыг гараараа зөөлөн массаж хийж, үсний угнаас үзүүр хүртэл тарааж, дараа нь дор хаяж 2 минут байлгана. Болгоомжтой зайлж угаана. Эмчилгээ дуусч, бүтээгдэхүүнийг арилгасны дараа шууд үр дүнг нь мэдэрж болдог давуу талтай. ДЭРМАТОЛОГИЙН ШИНЖИЛГЭЭТЭЙ - парабенгүй - цахиургүй - эрдэс тосгүй - sls агуулаагүй - хиймэл өнгөгүй - амьтны гаралтай найрлагагүй",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434263"
+    },
+    {
+      "id": 434260,
+      "sku": "400801",
+      "name": "Proraso After Shave Stone 100g",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 2310,
+      "compareAtPrice": 23100,
+      "discountPercent": 90,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": true,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/97e2490308ea11.webp",
+      "images": [
+        "/images/products/97e2490308ea11.webp"
+      ],
+      "description": "Италийн PRORASO брэндийн албан ёсны сахлын дараах арчилгаа — Proraso After Shave Stone 100g.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169586/434260"
+    },
+    {
+      "id": 434256,
+      "sku": "400960",
+      "name": "Proraso Shaving Foam Refresh 100ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "shaving",
+      "subCategoryLabel": "Сахал хусалт",
+      "price": 6600,
+      "compareAtPrice": 11000,
+      "discountPercent": 40,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/2a397a3ac4988f.webp",
+      "images": [
+        "/images/products/2a397a3ac4988f.webp"
+      ],
+      "description": "• Байгалийн гаралтай орц найрлагаар баяжуулсан\n • Өтгөн, баялаг бүтэцтэй\n • Сахлын хутганы гулсалтыг сайжруулна\n • Эвкалипт тос, ментолоор баяжуулна\n • Сэргээх үйлчилгээтэй\n Proraso Green сэргээгч сахлын хөөс нь сахлын хутганы гулсалтыг сайжруулдаг байгалийн гаралтай орц найрлагаар баяжуулж хөөсний өтгөн байдлыг онцгой болгодог. Түүний найрлага нь эвкалипт тос, гааны шинж чанаруудын ачаар цэвэршүүлэх, тайвшруулах үйлчилгээтэй, тааламжтай сэргээгч нөлөөг хослуулах зориулалттай.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169586/434256"
+    },
+    {
+      "id": 434255,
+      "sku": "432102",
+      "name": "Floid the genuine es 400ml",
+      "brandSlug": "proraso",
+      "brandName": "PRORASO",
+      "subCategorySlug": "aftershave",
+      "subCategoryLabel": "Сахлын дараах арчилгаа",
+      "price": 82500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "traditional-shaving"
+      ],
+      "thumbnail": "/images/products/fb0fdd80061062.webp",
+      "images": [
+        "/images/products/fb0fdd80061062.webp"
+      ],
+      "description": "AFTERSHAVE\n “THE GENUINE”\n Гайхамшигтай хэрнээ үргэлж орчин үеийн лосьон. Гоёмсог, боловсронгуй, халуун ногоотой, гэхдээ хамгийн гол нь эргэлзээгүй.\n Сахал хуссаны дараа түрхэх лосьон.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169585/434255"
+    },
+    {
+      "id": 433336,
+      "sku": "411230",
+      "name": "Marvis Blossom Tea 75ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 37500,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "blossom-tea",
+      "routines": [
+        "daily-oral"
+      ],
+      "thumbnail": "/images/products/44190ef084bc31.webp",
+      "images": [
+        "/images/products/44190ef084bc31.webp",
+        "/images/products/a654288520719f.webp",
+        "/images/products/2b07c44adc3174.webp",
+        "/images/products/6719a24989f257.webp"
+      ],
+      "description": "Италийн MARVIS брэндийн Цэцэгт цайны анхилуун амт амттай шүдний оо. Албан ёсны дистрибьютер Luscinia-аас.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169577/433336"
+    },
+    {
+      "id": 433321,
+      "sku": "411172",
+      "name": "Marvis Aquatic Mint 85ml",
+      "brandSlug": "marvis",
+      "brandName": "MARVIS",
+      "subCategorySlug": "toothpaste",
+      "subCategoryLabel": "Шүдний оо",
+      "price": 40700,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": "aquatic-mint",
+      "routines": [
+        "daily-oral",
+        "fresh-breath"
+      ],
+      "thumbnail": "/images/products/470fc659268f10.webp",
+      "images": [
+        "/images/products/470fc659268f10.webp",
+        "/images/products/d47225cb415722.webp",
+        "/images/products/0d2028accc19ad.webp",
+        "/images/products/bade2cdd2f6cea.webp"
+      ],
+      "description": "Далайн шинэхэн амтыг мэдрүүлэм сэрүүн, чихэрлэг гаа нь\n тууштай, тансаг байдлыг үлдээдэг.",
+      "hasOriginalDescription": true,
+      "sourceUrl": "https://luscinia.mn/products/169577/433321"
+    },
+    {
+      "id": 433304,
+      "sku": "428009",
+      "name": "Tenax pomade extra strong base 25ml",
+      "brandSlug": "tenax",
+      "brandName": "TENAX",
+      "subCategorySlug": "pomade",
+      "subCategoryLabel": "Үсний помад",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "flavorKey": null,
+      "routines": [
+        "hair-styling"
+      ],
+      "thumbnail": "/images/products/8ec32812388e4e.webp",
+      "images": [
+        "/images/products/8ec32812388e4e.webp"
+      ],
+      "description": "Италийн TENAX брэндийн албан ёсны үсний помад — Tenax pomade extra strong base 25ml.",
+      "hasOriginalDescription": false,
+      "sourceUrl": "https://luscinia.mn/products/169591/433304"
+    }
+  ]
+}
