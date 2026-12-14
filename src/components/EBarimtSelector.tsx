@@ -91,7 +91,7 @@ export function EBarimtSelector({
       </div>
 
       {recipientType === "organization" && (
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 12, marginBottom: 14 }}>
+        <div className="ls-grid-2" style={{ gap: 12, marginBottom: 14 }}>
           <div>
             <label htmlFor="ebarimt-tin" style={{ display: "block", fontSize: 12.5, fontWeight: 600, marginBottom: 6 }}>
               Байгууллагын ТТД / Регистр *

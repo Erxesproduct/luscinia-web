@@ -74,63 +74,66 @@ export function CatalogBrowser({ lockedBrand }: CatalogBrowserProps) {
   return (
     <div>
       {/* Filter Toolbar */}
-      <div
-        className="ls-card"
-        style={{
-          padding: 20,
-          marginBottom: 28,
-          display: "flex",
-          flexDirection: "column",
-          gap: 16,
-        }}
-      >
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr)",
-            gap: 12,
-          }}
-        >
-          <div style={{ position: "relative" }}>
-            <Search
-              size={16}
-              style={{ position: "absolute", left: 13, top: "50%", transform: "translateY(-50%)", color: "var(--ink-muted)" }}
-            />
-            <input
-              type="text"
-              className="ls-input"
-              style={{ paddingLeft: 38 }}
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Нэр, амт эсвэл төрлөөр хайх..."
-            />
+      <div className="ls-card ls-filter-toolbar">
+        <div className="ls-filter-grid">
+          <div className="ls-filter-field ls-filter-search">
+            <label htmlFor="catalog-search" className="ls-filter-label">
+              Хайлт
+            </label>
+            <div style={{ position: "relative" }}>
+              <Search
+                size={16}
+                style={{ position: "absolute", left: 13, top: "50%", transform: "translateY(-50%)", color: "var(--burgundy)" }}
+              />
+              <input
+                id="catalog-search"
+                type="text"
+                className="ls-input"
+                style={{ paddingLeft: 38 }}
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Нэр, амт эсвэл төрлөөр хайх..."
+              />
+            </div>
           </div>
 
-          <select
-            className="ls-select"
-            value={category}
-            onChange={(e) => setCategory(e.target.value)}
-            aria-label="Ангиллаар шүүх"
-          >
-            <option value="all">Бүх ангилал</option>
-            {subCategories.map((sc) => (
-              <option key={sc.slug} value={sc.slug}>
-                {sc.label}
-              </option>
-            ))}
-          </select>
+          <div className="ls-filter-field">
+            <label htmlFor="catalog-category" className="ls-filter-label">
+              Ангилал
+            </label>
+            <select
+              id="catalog-category"
+              className="ls-select"
+              value={category}
+              onChange={(e) => setCategory(e.target.value)}
+              aria-label="Ангиллаар шүүх"
+            >
+              <option value="all">Бүх ангилал</option>
+              {subCategories.map((sc) => (
+                <option key={sc.slug} value={sc.slug}>
+                  {sc.label}
+                </option>
+              ))}
+            </select>
+          </div>
 
-          <select
-            className="ls-select"
-            value={sortBy}
-            onChange={(e) => setSortBy(e.target.value as typeof sortBy)}
-            aria-label="Эрэмбэлэх"
-          >
-            <option value="featured">Онцлох & эрэлттэй</option>
-            <option value="price_asc">Үнэ: Багаас их рүү</option>
-            <option value="price_desc">Үнэ: Ихээс бага руу</option>
-            <option value="discount">Хямдралтай эхэнд</option>
-          </select>
+          <div className="ls-filter-field">
+            <label htmlFor="catalog-sort" className="ls-filter-label">
+              Эрэмбэлэх
+            </label>
+            <select
+              id="catalog-sort"
+              className="ls-select"
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as typeof sortBy)}
+              aria-label="Эрэмбэлэх"
+            >
+              <option value="featured">Онцлох</option>
+              <option value="price_asc">Үнэ: Бага → Их</option>
+              <option value="price_desc">Үнэ: Их → Бага</option>
+              <option value="discount">Хямдралтай</option>
+            </select>
+          </div>
         </div>
 
         <div
